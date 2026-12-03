@@ -37,6 +37,7 @@ Use the resulting content as context and ask Claude:
 
 Take the result. Then, go to x.com. For each post:
 - Open a new Chrome tab and find a fitting picture for the post.
+- Copy the picture.
 - Go back to x.com and publish the post with the newly found picture (the account is Premium, no character limit concern). 
 
 When everything is posted, find on the feed an external post which has between 30 and 100 comments.

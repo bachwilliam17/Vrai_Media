@@ -1,6 +1,7 @@
 import sys
-sys.path.append("/Users/williambach/Documents/Python Library/LLM Requests")
+sys.path.append(r"C:/Users/Admin/Documents/Python Library/LLM-Requests-via-Python")
 from IA_prompts import prompt_IA
+
 
 
 """
@@ -38,7 +39,8 @@ def get_pdv(desc_sujet, prompt_synthese):
 
 """
     Generer une synthese des points de vue de chaque bord politique 
-    pour tous les sujets d'actualite
+    pour tous les sujets d'actualite 
+    -> Produit un contexte pour prompt IA
 """
 def get_points_de_vue(sujets, desc_articles, prompt_synthese):
     print("\nRecuperation de la synthese des points de vue pour chaque camp ..")

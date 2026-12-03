@@ -6,995 +6,984 @@
 <journal>
 Le Monde
 gauche
-1. EN DIRECT, canicule : jusqu’à 39 °C attendus samedi, 24 départements en vigilance rouge ; la troisième vague de chaleur en deux mois aggrave les risques d’incendies
-2. Commerces : les faillites en cascade vident les centres-villes
-3. Coupe du monde 2026 : l’Espagne de Luis de la Fuente remporte face à la Belgique de Rudi Garcia un match tactique tout en coaching
-4. Donald Trump affirme que l’Iran veut l’« assassiner », Téhéran maintient avoir « tenu parole » sur l’accord de cessez-le-feu
-5. Ségolène Royal, Raphaël Glucksmann, François Hollande… La primaire sociale-démocrate cherche ses candidats
-6. EN DIRECT, guerre en Ukraine : Kiev dit avoir abattu 111 drones et deux missiles russes pendant la nuit ; dix blessés signalés dans la capitale
-7. NBA : Victor Wembanyama prolonge son contrat avec les San Antonio Spurs de plusieurs années
-8. Projet de loi Ripost : l’Assemblée facilite l’expulsion des locations touristiques et des locaux squattés
-9. Le maire, la commerciale et le contrat à 38 000 euros : ces communes victimes de pratiques commerciales douteuses
-10. L’épidémie d’Ebola, toujours hors de contrôle, se propage en RDC à une vitesse inédite
-11. La mort d’un Mexicain tué par l’ICE à Houston ravive le débat sur la police de l’immigration, alors que la chasse aux sans-papiers s’accélère
-12. Patrick Bruel visé par une nouvelle plainte pour viol
-13. En Malaisie, le durian devient un enjeu de campagne électorale dans l’Etat de Johor
-14. Location saisonnière : quelles sont les obligations fiscales à prévoir ?
-15. L’industrie musicale propose de créer un label pour les morceaux générés par IA, en plein essor sur les plateformes
-16. France-Australie : Fabien Galthié fait le pari d’un duo Ntamack-Jalibert pour affronter les Wallabies au Championnat des nations de rugby
-17. Aux Rencontres de la photographie d’Arles, l’exposition « Nous ne sommes pas seuls » explore la fabrique d’images extraterrestres
-18. Comparatif : les meilleurs casques audio pour enfants
+1. Incendie en Gironde : à Cestas et à Marcheprime, sur les avant-postes qui défendent Bordeaux
+2. « Je n’aurais pas cru que cela puisse se passer dans la ville la plus “queer-friendly” du monde » : Berlin bouleversée par l’attentat contre la Marche des fiertés
+3. Kirkenes, le petit port sur la nouvelle route de l’Arctique où grouillent les espions
+4. EN DIRECT, guerre au Moyen-Orient : Donald Trump assure que les Etats-Unis disposent de suffisamment de munitions
+5. EN DIRECT, guerre en Ukraine : une attaque de drones ukrainiens fait deux morts dans le sud de la Russie, selon les autorités locales
+6. Canicule : quand l’architecte des bâtiments de France s’oppose à une climatisation
+7. La réouverture du musée Nissim de Camondo, à Paris, reportée à 2030
+8. En Colombie, le président élu annonce qu’il va rompre les relations diplomatiques avec Cuba et le Nicaragua
+9. « L’IA repose sur une géographie concrète, mettant des territoires au service du calcul, selon une logique de comptoirs »
+10. Le Brésil rappelle son ambassadeur en Argentine après des « propos offensants » de Javier Milei, qui s’en prend aussi au Mexique et au Parti démocrate américain
+11. Tadej Pogacar, la passe de cinq sur le Tour de France et une perpétuelle quête de défis
+12. A Antibes, sur la plage de Salis, l’imbattable pan-bagnat de Chez Josy
+13. En Inde, la mobilisation des « cafards », mouvement de contestation de la jeunesse, fragilise Narendra Modi
 </journal>
 
 
 <journal>
 Le Figaro
 droite
-19. Un incendie a consumé 4 hectares en forêt de Fontainebleau, un hélicoptère bombardier d’eau engagé par les pompiers
-20. Drôme : le feu en «évolution favorable», une partie des moyens désengagés
-21. EN DIRECT - Canicule : la 9e étape du Tour de France raccourcie dimanche en raison de la chaleur
-22. Incendies : 32 personnes suspectées d'être à l'origine de départs de feu interpellées depuis le début de l’été, annonce Laurent Nuñez
-23. Jusqu’à 42 °C mardi : découvrez l’évolution de la nouvelle vague de chaleur en cartes
-24. Départs en vacances : plus de 900 km de bouchons sur fond de canicule, selon Bison Futé
-25. EN DIRECT - Tour de France : «Il y a lui et les autres», le grand numéro de Tim Merlier, vainqueur d’une deuxième étape d’affilée
-26. Tour de France : «Il a le seum ! Ils ont perdu», dans le peloton, Vauquelin chambre les Belges éliminés du Mondial
-27. Tour de France : Paul Seixas masqué au départ de Périgueux pour éviter les virus
-28. Le palmarès des 30 sancerres qui ont séduit la rédaction du Figaro
-29. Éric Delbecque : « La confiance envers la police n’est pas un privilège, mais la condition de l’autorité »
-30. Tour de France : l’étape de dimanche raccourcie en raison de la canicule, une décision inédite
-31. Tour de France : Pogacar conserve la tête, Vingegaard n’a pas dit son dernier mot... Le classement général après la 8e étape
-32. Présent à la Coupe du monde, l’international sud-africain Jayden Adams décède à 25 ans
-33. EN DIRECT - Coupe du monde 2026 : mort tragique d’un joueur sud-africain, Ibrahimovic dézingue Garcia, accord entre Klopp et l’Allemagne
-34. «C’est un groupe spécial» : après la revanche à Mexico, l’Angleterre veut confirmer sa montée en puissance
-35. Qui est Isabel Hangseng Johansen, la petite amie d’Erling Haaland, mère de son fils et ancienne footballeuse ?
-36. «Ce n’est pas la même chose si l’on est vu à Monaco qu’à Palavas-les-Flots» : les candidats à la présidentielle face au dilemme de faire campagne cet été
-37. Morbihan : 1500 personnes rassemblées pour une rave-party illégale
+14. Jusqu’à 42 °C attendus mercredi... Découvrez l’arrivée de la quatrième vague de chaleur en carte
+15. «Totalement inédit» : avec le retour d’une quatrième canicule cette semaine, quelles sont les régions les plus touchées ?
+16. La météo du lundi 27 juillet : l’été de retour, une nouvelle vague de chaleur pressentie
+17. En 2030, où pourra-t-on encore échapper aux canicules ? Notre classement des villes les plus respirables
+18. EN DIRECT - Incendies en France : les pompiers «toujours pas maîtres du feu» malgré «moins» de foyers actifs
+19. Incendie en Gironde : Bercy annonce «13.000 entreprises» évacuées et des aides pour les sinistrés
+20. À Lyon, un épisode de pollution en cours déclenché par les incendies en Gironde
+21. Incendie en Gironde : les assureurs en première ligne face aux sinistres
+22. Jets de mégots, barbecue, débroussaillement : les incendies vous incitent-ils à changer vos comportements ?
+23. EDF va s’appuyer sur Technip Energies pour le « chantier du siècle » et tenir le délai des réacteurs EPR 2
+24. Incendie en Gironde : la carte des feux de forêt en cours près du bassin d’Arcachon
+25. Incendie en Gironde : après cinq jours d’enfer, une première accalmie se dessine
+26. Incendies : le dernier Conseil des ministres avant la pause estivale vire à la réunion de crise
+27. «Je n’ai jamais vu ça» : au CHU de Bordeaux, on pousse les murs pour accueillir les patients et résidents d’Ehpad naufragés du feu
+28. L’Iran a convoqué l’ambassadeur de France pour dénoncer une «ingérence»
+29. Donald Trump suspend ses frappes contre l’Iran par crainte de manquer de missiles
+30. Guerre au Moyen-Orient : chute des prix du pétrole, les marchés parient sur l’accalmie entre les États-Unis et l’Iran
+31. « Ils cherchent des boucs émissaires » : dans le nord de la Cisjordanie, raids militaires et attaques de colons après une fusillade meurtrière
+32. «Le Monde a décidé de sortir l’artillerie lourde» : Bernard Arnault écrit sa colère après une enquête consacrée à LVMH
+33. Stevie Wonder annonce un nouvel album pour 2027 avec des titres inédits composés au début de sa carrière
 </journal>
 
 
 <journal>
-Libération
+LibÃ©ration
 gauche
-38. Canicule et Tour de France 2026 : le parcours de la 9e étape en Corrèze réduit de 30 kilomètres
-39. Relief escarpé, végétation sèche, résidents non hispanophones… En Espagne, autour de Los Gallardos, une région dans le piège de l’incendie
-40. EN DIRECT - 37 départements en vigilance rouge dimanche, l’étape du Tour de France raccourcie à cause de la chaleur
-41. «Dévoué comme un porc» : en Chine, polémique autour du message interne d’un géant de la viande porcine
-42. Grand Arles Express 2026, trois expos hors les murs
-43. Tour de France 2026 : à Bergerac, Tim Merlier, le plein tube de l’été
-44. Le Louvre, la tour Eiffel et le musée d’Orsay réduisent leurs horaires d’ouverture : «Les montées en températures ne garantissent plus le confort des visiteurs ni des agents»
-45. Présidentielle : Clémentine Autain renonce à sa candidature après le plantage de la primaire à gauche
-46. «Que ma tombe fasse perdurer le scandale !» : un sketch de catin sur Grisélidis Réal joué au cimetière de Genève
-47. L’avion Air Force One offert par le Qatar à Donald Trump est-il vraiment sûr ?
-48. Top des ventes de livres : Fred Vargas, Siri Hustvedt et Pauline Peyrade sur la photo
-49. Corée du Sud : dans la vallée des semi-conducteurs, l’IA transforme déjà les paysages
-50. Parcoursup : plus de 126 000 candidats encore en attente d’une proposition
-51. EN IMAGES - L’équipe de France victorieuse face au Maroc à travers l’écran de la photographe Florence Pernet
-52. Le guide suprême iranien Mojtaba Khamenei affirme que «la vengeance de la mort de son père doit s’accomplir inévitablement»
-53. Rencontres d’Arles 2026 :  les fleurs en trois expos
-54. Lire n’est pas qu’une question de plaisir, c’est un instrument d’émancipation
-55. En Iran, l’absence du nouveau Guide suprême aiguise les rivalités au sein du pouvoir
-56. «La question, c’est de savoir si on va passer l’été» : des éditeurs indépendants de gauche en danger
-57. Que sait-on d’une fausse vidéo de menace du Hezbollah contre la France, apparue jeudi sur X ?
-58. Chine : près de 900 000 personnes évacuées à l’approche du typhon Bavi
-59. Rugby : le XV de France assomme l’Australie à Brisbane
-60. En Asie du Sud-Est, le durian victime de son succès fou
-61. La semaine vue par Coco : Marine Le Pen condamnée et la France caniculée
-62. A Cuba, l’artiste contestataire Otero Alcántara reste prisonnier du régime
-63. Victor Wembanyama prolonge aux San Antonio Spurs de « plusieurs années »
-64. Entre 14 et 20 millions d’espèces d’insectes sur Terre : «Cela prouve que nous avons une connaissance très incomplète de la biodiversité qui nous entoure»
-65. A Bergerac, le gravlax de magret de canard du Dr Robert
-66. Etats-Unis : avant les «midterms», Trump accusé de «s’emparer du contrôle des élections»
-67. France-Maroc sous hypnose des commentateurs, par Julie Neveux
-68. Look de touristes étrangers : «Quand je suis à Paris, je ne quitte pas mon hôtel sans être bien sapé»
-69. Au Festival d’Avignon, Jean-Luc Mélenchon fait son show en dilettante
-70. Incendie en Espagne : «évolution favorable» selon les autorités
-71. Delphine Batho, candidate à la présidentielle : «Face au réchauffement climatique, notre projet ne doit pas être juste de survivre, mais de vivre»
-72. Coupe du monde : et si on foutait la paix aux gens qui photographient leur télé ?
-73. Condamnation de Lakhdar Matoug pour le meurtre d’Assia B. : derrière l’indicible, la mécanique classique des féminicides
-74. Canicule : «On observe une hiérarchie sociale dans l’accès à la fraîcheur»
-75. Au Festival d’Avignon 2026, les spectacles du off à ne pas manquer (la suite)
-76. A Paris, fin du centre psychiatrique d’accueil et de crise Ginette-Amado : «Tout ce qu’on a bâti est jeté à la poubelle du jour au lendemain»
-77. Moyen-Orient : l’Iran dit avoir «tenu parole», Trump maintient que le cessez-le-feu est «terminé»
-78. 70°C sur un toboggan, 24°C sous les arbres : en pleine canicule, Paris passe l’épreuve de la caméra thermique
-79. Deux cents ans après son invention, la photographie mérite une politique publique
-80. «Elle avait pris sa décision dans la voiture» : dans les coulisses de ce jour où, condamnée, Marine Le Pen a choisi de rester candidate
-81. Non, la France ne pointe pas à la 99e place «du classement des pays les plus sûrs de la planète»
-82. Coupe du monde 2026 : le sélectionneur suisse Murat Yakin, en route pour écrire la plus Bâle page de l’histoire de la «Nati» ?
-83. «Le soccer a pris toute la place» : Kansas City vibre pour la Coupe du monde avant le quart Argentine-Suisse
-84. Retour en photos au pays des raves
-85. «J’ai l’impression de manier la photographie comme on manie la langue» : plongée dans la mer d’images d’Anne-Lise Broyer
-86. Coupe du monde 2026 : l’Espagne s’impose 2-1 face à la Belgique et affrontera les Bleus en demie
-87. Rencontres d’Arles 2026 : au Ghana, la photographie contre l’impérialisme
+34. Incendies : les frais de relogement des 220 000 évacués seront pris en charge par les assurances, assure le gouvernement
+35. Présidentielle : Laurent Panifous, ce ministre prêt à soutenir deux candidats de deux camps différents
+36. Kylian Mbappé s’offre une page dans plusieurs journaux pour remercier les Français après la Coupe du monde
+37. EN DIRECT - Incendies en France : le nombre de foyers actifs en baisse mais les pompiers «toujours pas maîtres du feu»
+38. Etats-Unis : trois morts et au moins quatre blessés dans une fusillade à Seattle, un suspect interpellé
+39. Présidentielle : Bruno Le Maire, ce vrai-faux candidat qui fait la leçon à tous les autres
+40. Zelensky au Royaume-Uni, une centaine de drones russes neutralisés, attaque ukrainienne en Russie… L’actu de la guerre en Ukraine ce lundi 27 juillet
+41. Petit guide de survie pour ceux qui hurlent devant une araignée ou une punaise
+42. A Berlin, après l’attentat islamiste contre la Marche des fiertés : «C’est notre société qui est attaquée»
+43. Après le succès du Tour à Montmartre, Emmanuel Grégoire veut organiser «une course professionnelle» de cyclisme dans le Grand Paris
+44. Crime au manoir : aux racines du conflit fatal, une ferme prospère et un testament empoisonné
+45. Coupe du monde : Javier Milei accuse le Brésil, le Mexique et les démocrates américains d’avoir mené «une campagne anti-argentine»
+46. Au Royaume-Uni, la méthode Burnham entre coups de com et coups de pouce
+47. Succession : Bernard Arnault dément toute «fissure» au sein de sa famille
+48. Mon amour d’été : «Il alterne entre des visites surprises et me laisser sans nouvelles pendant plusieurs jours»
+49. L’Algérie face à une vague historique de feux de forêt
+50. Le feu «globalement stable» en Gironde, l’auteur présumé de l’attaque à Berlin tué, une nouvelle vague de chaleur… L’actu de ce lundi 27 juillet au matin
+51. Cet été, 30 chiffres aussi dingues qu’inutiles
+52. «Dirty Dancing» : la guerrière danse de Patrick Swayze et Jennifer Grey
+53. Canicule effroyable, Pogacar intouchable, «Seixasmania»… Cinq choses à retenir du Tour de France 2026
+54. Quiz : «Girls» ou «boys», en bands organisés
+55. Photo d’un couple sur une plage face aux incendies : comme un symbole de nos contradictions face aux dangers climatiques
+56. Canadair, financement… Attaqué sur les incendies par l’opposition, l’exécutif se défend de tout manquement
+57. Ecosse, Algérie, Italie… Ces autres pays gravement touchés par des incendies
+58. «Il faut changer de position pour ne pas avoir de crampe» : Montmartre bondé et en folie pour la dernière étape du Tour de France
+59. Incendies en Gironde et dans les Landes : un événement dont il faudra prendre la mesure
+60. Incendies : en Espagne, des feux effroyables et une union politique introuvable
+61. Incendies en Gironde, dans les Landes et le Var : la situation reste «très défavorable», selon Laurent Nuñez
+62. Guerre à Gaza : le gouvernement israélien valide l’entrée d’une force de sécurité internationale dans l’enclave palestinienne
+63. Incendies : dans les Landes, les nerfs des évacués lâchent
+64. «Ce matin, je me suis levé avec l’idée d’aider» : au parc des expositions de Bordeaux, la vie s’organise auprès des sinistrés des flammes
+65. Tour de France 2026 : Van der Poel triomphe sur les Champs-Elysées lors d’un final monumental
+66. En Gironde, le calvaire des pompiers face à un «immaîtrisable» brasier
+67. «Sous le ciel de Kyoto», deux ados frappés par la fougue
+68. Laurence Vilaine : «Un environnement qui m’apaise, une compagnie qui me rassure»
+69. Incendies : une «probable» nouvelle vague de chaleur à partir de mardi, selon Météo-France
+70. Honduras : l’ancien président Juan Orlando Hernández de retour au pays après la grâce accordée par Donald Trump
+71. Avec «Music, Fashion, Film», Charli XCX s’érige en pur produit de son tempo
+72. Les Tamouls, esprit de La Chapelle à Paris : «C’est comme si on était à la maison»
+73. L’attaque de la Gay Pride à Berlin était «un attentat terroriste islamiste», affirme le ministre de l’Intérieur
+74. Entre sites sensibles à protéger et rumeurs d’évacuation, Bordeaux assure «se préparer à tous les scénarios»
+75. Incendies dévastateurs en France et en Espagne, attentat islamiste à Berlin, fin du Tour de France… L’actu de ce week-end des 25 et 26 juillet
+76. «Summerboy» de Félix Auvard, belle idylle en mer
+77. Guerre au Liban : Beyrouth condamne les attaques israéliennes qui empêchent le déploiement de l’armée dans le sud
+78. Midterms aux Etats-Unis : dans le Maine, les démocrates choisissent une figure locale après la chute de leur étoile progressiste
+79. India Hair, actrice : à bas bruit
+80. L’Iran épargné par les bombardements américains pour la deuxième nuit consécutive
+81. Royaume-Uni : face à Donald Trump, le nouveau Premier ministre, Andy Burnham, promet de «défendre l’intérêt national»
+82. Etats-Unis : le ministère de la Guerre à haut niveau de testostérone, dernier délire masculiniste de Trump
+83. François Morellet au centre Pompidou-Metz : liberté j’écris ton nombre
 </journal>
 
 
 <journal>
 Mediapart
 gauche
-88. L’immunité présidentielle, la carte joker de Marine Le Pen pour éviter un passage par la case prison
-89. La canicule révèle le cruel manque d’arbres des grandes villes
-90. Se loger ou vieillir dignement: le dilemme absurde des Canadiens
-91. Pourquoi le vivant ne supporte pas la chaleur
-92. «L’Odyssée» sort au cinéma et ravive la question de la race sous l’Antiquité
-93. Un an après les massacres d’Alaouites en Syrie, la population de Saboura enfermée dans la peur
-94. «Le mouvement des flamants roses s’attaque à tous les piliers du pouvoir albanais»
-95. Primaire de gauche: Olivier Faure perd son pari... et bientôt son parti?
-96. Incendie de Die: des évacuations chaotiques et une communication verrouillée
-97. Entre le Burkina Faso et la France, les drames humains de la rupture diplomatique
+84. Arnaques et cannabis: les transactions douteuses de CentralPay, spécialiste français des paiements
+85. De Black Lives Matter à la Palestine: aux États-Unis, Cori Bush prépare son retour
+86. Marche des fiertés à Berlin: le gouvernement évoque un «attentat terroriste islamiste», le suspect abattu par la police
+87. Les maires LFI tentent d’inventer une pratique insoumise du pouvoir
+88. David Guiraud, maire de Roubaix: «J’ai peut-être un peu changé»
+89. Dans les Pyrénées, les attaques d’ours baissent, mais les anti-ursidés ne décolèrent pas
+90. Quand les empires font naufrage dans des voies d’eau
+91. À Castres, la nouvelle mairie RN recrute dans les organisations catholiques rigoristes
+92. À Moulins, un prof à la retraite accusé d’un délit de solidarité qui n’a pas lieu d’être
+93. Face au dérèglement climatique, l’adaptation «en pointillé» des collectivités locales
 </journal>
 
 
 <journal>
 Valeurs Actuelles
 droite
-98. 400 ans de la Marine nationale : comment le cardinal de Richelieu a bâti la flotte française
-99. Madame de Sévigné : la femme qui a transformé ses lettres en chef-d’œuvre
-100. Présidentielle 2027 : Marine Le Pen en tête, Mélenchon s’installe selon un sondage
-101. Le vestiaire estival intelligent
-102. Classement 2026 des auto-écoles par taux de réussite et rapport qualité-prix en France
-103. Dons défiscalisés et lobbying assumé, le cas Oxfam France interroge
-104. « Culture de la violence » : Grenoble, deux élus exclus de LFI dénoncent violences, harcèlement et jeux de pouvoir
-105. Livio : une Toscane devenue Neuilléenne
-106. Le maire LFI Bally Bagayoko dans la tourmente après l’annulation de l’élection de ses adjoints
-107. « Permis de tuer » : les cinq intox d’Amnesty International sur la loi sur les tirs policiers
+94. Mis en cause par plusieurs doctorantes, le gendre d’Edwy Plenel, directeur de recherche au CNRS suspendu
+95. [TRIBUNE] Yves d’Amécourt : Les incendiaires allument les flammes, la bureaucratie les nourrit
+96. Maurice G. Dantec, l’écrivain visionnaire qui avait anticipé notre monde numérique
+97. Christophe Eoche-Duval : Édouard Philippe veut-il vraiment guérir la France de sa folie normative ?
+98. Loi Bergé, « ingérences intérieures », Chat Control : ces textes qui renforcent la surveillance et la censure numérique
+99. [ENTRETIEN] « Les maires font face à un véritable enfermement administratif », dénonce Alexandra Masson
+100. À Lyon, l’étrange destin de l’église des canuts de la Croix-Rousse
+101. Livre : « Petit manuel des valeurs et repères de la France », de Dimitri Casali et Jean-François Chemain… La France, une vocation universelle multiséculaire
+102. Comment reconnaître un pédocriminel ?
+103. « On sort les citernes et les tracteurs » : face aux incendies, les agriculteurs se mobilisent pour apporter de l’eau sur le front
 </journal>
 
 
 <journal>
 France Info
 gauche
-108. Feux d'artifice du 14-Juillet, bals des pompiers à Paris, festivals… On fait le point sur les perturbations provoquées par la canicule
-109. Canicule : 26 millions de Français seront concernés par la vigilance rouge à partir de dimanche midi
-110. Météo-France place 37 départements en vigilance rouge canicule à partir de dimanche midi, 46 en vigilance orange
-111. Un départ en vacances perturbés par les fortes chaleurs
-112. Orages dans le sud-ouest : de nombreux foyers encore privés d'électricité
-113. "L'armée américaine est prête à détruire complètement toutes les régions d'Iran" : comment la trêve entre Washington et Téhéran a volé en éclats cette semaine
-114. Coupe du monde 2026 : Erling Haaland est "une machine, une bête", déclare l'attaquant anglais Harry Kane, qui affronte la Norvège avec les Three Lions en quarts
-115. Incendie dans le sud de l'Espagne : "Franchement, j'ai vu la mort", témoigne une touriste française
-116. 1 500 personnes rassemblées dans le Morbihan pour une rave-party illégale malgré la vigilance rouge canicule et un risque élevé d'incendie
-117. Tour de France 2026 : la 9e étape en Corrèze raccourcie en raison de la canicule
-118. Tour de France 2026 : le résumé de la deuxième victoire de suite de Tim Merlier, après une 8e étape sans relief en Dordogne
-119. Nouvelle victoire pour Tim Merlier, vainqueur au sprint de la 8e étape du Tour de France 2026
-120. Les célèbres citadelles de Peyrepertuse, Quéribus ou Montségur, bientôt classées à l'Unesco, ne seront plus désignées comme "cathares"
-121. Près de 2 millions de personnes évacuées en Chine à l'approche du typhon Bavi
-122. Football : Jayden Adams, international sud-africain, est mort quelques jours après avoir disputé la Coupe du monde 2026
-123. Après les orages nocturnes, 20 000 foyers privés d'électricité dans le Sud-Ouest
-124. NOS JOURS HEUREUX. "C'est une deuxième vie ici" : la parenthèse dorée des habitués du camping, près de l'océan et loin des tracas
-125. Une première cérémonie d’hommage national à Alfred Dreyfus organisée dimanche, en présence d'Emmanuel Macron
-126. Tour de France 2026 : les sprinteurs attendus en Dordogne... La 8e étape en questions
-127. Coupe du monde 2026 : le sélectionneur de l'Argentine rejette les accusations de favoritisme envers Lionel Messi et ses coéquipiers
-128. Plus de 126 000 candidats sont encore en attente d'une proposition sur Parcoursup
-129. "Il a le seum" : Kévin Vauquelin chambre Remco Evenepoel après la défaite de la Belgique face à l’Espagne en Coupe du monde
-130. Varsovie va ériger un mur du souvenir pour les victimes du "génocide" commis par les "nationalistes ukrainiens" pendant la Seconde Guerre mondiale
-131. Hisae Iwaoka, l'autrice de mangas qui rêve d'une harmonie entre l'humain et la nature
-132. Des perquisitions ont eu lieu fin juin au département des Bouches-du-Rhône et à la métropole Aix-Marseille pour des soupçons de favoritisme et de corruption
-133. Coupe du monde de foot 2026 : Emmanuel Macron ne se rendra pas aux Etats-Unis pour la demi-finale France-Espagne
-134. Le XV de France surclasse l'Australie dans le deuxième match du Championnat des nations
-135. Coupe du monde 2026 : des centaines d'enfants péruviens prénommés Haaland, en l'honneur de l'attaquant star de la Norvège
-136. Grands-mères : passer du temps avec ses petits enfants, la recette pour rester jeune ?
-137. L'Iran dit avoir "tenu parole", Donald Trump maintient que le cessez-le-feu est "terminé"
-138. Le régime iranien veut-il assassiner Donald Trump ?
-139. "Ils ont mis des drapeaux partout et du maquillage" : dans un Ehpad des Yvelines, les résidents suivent les Bleus à la Coupe du monde
-140. L'Espagne rejoint l'équipe de France dans le dernier carré après sa victoire sur le fil contre la Belgique en quarts de finale de la Coupe du monde
-141. Un feu de forêt fait au moins 12 morts et 23 disparus en Andalousie, dans le sud de l'Espagne
-142. "Il n'y a pas de mot pour décrire l'accueil qu'on a ici" : à Garrucha en Andalousie, la solidarité s'organise pour accueillir les sinistrés de l'incendie
+104. Incendies : les frais de relogement des personnes évacuées seront bien pris en charge par les assureurs, annonce le gouvernement
+105. La France a-t-elle des moyens anti-incendie "supérieurs à ses voisins" ?
+106. Femme enceinte, prof de surf, patron d'un chantier naval... Avec des moyens dérisoires, ces habitants aident les pompiers à lutter contre les incendies en Gironde
+107. "L'évacuation de Bordeaux n'est pas à l'ordre du jour" pour le moment malgré l'avancée des feux, selon la porte-parole du gouvernement
+108. Regardez la progression au fil des heures des incendies qui ravagent la Gironde et les Landes
+109. Incendies en France : comment venir en aide aux sinistrés, soutenir les pompiers ou préparer l'après ?
+110. Tranchées, feux tactiques... Comment la sécurité des installations industrielles menacées par les incendies en Gironde est renforcée
+111. Comparez l'ampleur de la surface brûlée cette année par les incendies avec la taille de votre commune
+112. Des Français bien classés, une canicule terrible, les contrôles antidopage... Ce que l'on a aimé et pas aimé du Tour de France 2026
+113. "Mon corps n'est pas encore descendu en température" : jambes gonflées, fatigue, crises d'angoisse... Ils sont traumatisés par la canicule de juin 2026
+114. En Espagne, de premiers retours prévus lundi pour certains évacués près de Madrid, l'incendie "toujours pas maîtrisé"
+115. L'Iran convoque l'ambassadeur de France après l'interpellation de deux diplomates français à Téhéran, accusés "d'ingérence"
+116. Reprise de Fibre Excellence, dernier fabricant français de pâte à papier marchande : Carole Delga appelle à "ne pas se disperser en polémiques inutiles"
+117. Papiers importants, eau, chargeur de téléphone... Les conseils des pompiers sur ce qu'il faut prendre avec soi en cas d'évacuation d'urgence, face à un incendie ou une autre catastrophe
+118. Incendie en Gironde : certains résidents d'Ehpad réfugiés au Parc des expositions de Bordeaux "ne vont pas très bien", s'inquiète une représentante du secteur
+119. Incendies dans le Sud-Ouest, vague de chaleur... Vers des vacances "en veille active et mobilisable à n'importe quel moment" pour le gouvernement
+120. "Merci pour tout": Kylian Mbappé achète une page de publicité pour adresser une lettre aux supporters français après la Coupe du monde
+121. Guerre au Moyen-Orient : au Yémen, la crainte d'une prise de contrôle du détroit de Bab el-Mandeb par les houthis
+122. Aux Etats-Unis, une fusillade fait trois morts et au moins quatre blessés à Seattle
+123. Deux morts en Russie dans une attaque de drones ukrainienne
+124. "La commune a été encerclée par les flammes" : dans le village du Porge, 175 maisons ont été détruites par l'incendie qui ravage la Gironde
+125. La SNCF prolonge l'annulation et l'échange sans frais, la circulation des trains toujours interrompue dans le Sud-Ouest  en raison des incendies
+126. Le suspect de l'attaque meurtrière survenue samedi soir à Berlin lors de la Marche des fiertés tué par la police
+127. Un "orage de feu" : qu'est-ce que le pyrocumulonimbus, ce phénomène jamais vu en France, observé dans l'incendie en Gironde ?
+128. "À quel point l'arbre est-il capable de refaire des pommes ?" : des chercheurs en quête d'arbres fruitiers plus résilients face au réchauffement climatique
+129. "Chaque jour, l'essence augmente de 2 ou 3 centimes" : la grogne des automobilistes new-yorkais confrontés à la flambée des prix liée à la guerre avec l'Iran
+130. "Le jour où on arrête, le feu arrive au village" : dans les Pyrénées-Orientales, les agriculteurs érigent un rempart contre les flammes
+131. Le Lucas Museum va exposer des pièces inédites de l'univers "Star Wars" à Los Angeles
+132. Aux Iles Salomon, les autorités redoutent plusieurs morts après un glissement de terrain dans une mine d'or
+133. La chanteuse Zazie annonce porter plainte après la diffusion sur internet de fausses informations faites en son nom
+134. Pourquoi les données géographiques du téléphone de Cédric Jubillar relancent la piste d'une possible préméditation du meurtre de son épouse
+135. Cyclisme : Emmanuel Grégoire annonce vouloir créer une course professionnelle "classique grand parisienne"
+136. La naissance de Paul Seixas sur le Tour de France, aucun succès d'étape, le panache de Baptiste Veistroffer… Le bilan des Français sur la Grande Boucle 2026
+137. "On m'aurait dit ça en début de saison, je n’y aurais peut être pas cru" : entre espoirs et réalité, quel bilan pour Paul Seixas sur son premier Tour de France ?
+138. Tadej Pogacar remporte un 5e Tour de France, première pour Lando Norris, record de France du 400 m pour Vessat... Le récap sport du week-end
+139. Vers un retour de la canicule ? Ce que prévoit Météo-France cette semaine
+140. Avec l'unité militaire d'urgence, l'Espagne a fait de son armée un pilier de la lutte contre les incendies
+141. L'Afrique du Nord touchée par des chaleurs extrêmes et des incendies
 </journal>
 
 
 <journal>
 L'Obs
 gauche
-143. « Marcello Mio » : Chiara Mastroianni, Catherine Deneuve, une affaire de famille
-144. « The Bear » : la série qui nous plonge en immersion dans une cuisine en surchauffe
-145. « Marche ou crève » : le « Squid Game » imaginé par Stephen King il y a cinquante ans
-146. Incendies : 32 personnes suspectées d’être à l’origine de départs de feu interpellées
-147. « Une sorte de geyser de carbone » : comment les feux de forêts aggravent... les feux de forêts
-148. « Elle le détourne de ses devoirs conjugaux » : entre Marie Curie et Paul Langevin, une passion qui fit polémique
-149. Valérie Dréville au Festival d’Avignon : « Ici, on aborde chaque rôle, riche de tous les fantômes qui nous ont précédés »
-150. Venezuela : le bilan du double séisme dépasse les 4 000 morts
-151. Stéphane Demoustier, un réalisateur tout sauf tiède : « On fait aussi un film en réaction au précédent »
-152. Entre Téhéran et Washington, les médiateurs reprennent leurs efforts après les frappes
-153. Faut-il poser en photo à côté des œuvres ?
-154. Des bébés Haaland, une pelouse à 10 millions d’euros et l’Argentine dans le viseur du FBI : le bulletin de la Coupe du Monde de Trump
-155. Comment Lyas a brisé l’entre-soi de la mode : « Ne pas rentrer dans les codes est peut-être ce qu’il y a de plus sexy »
-156. « 10 ans après, journal d’un retour en Syrie » : un podcast poignant sur l’exil
-157. Dans l’Angleterre du XIXe, Edith Lanchester a été internée pour ne pas avoir voulu épouser l’homme qu’elle aimait
-158. Après le succès des cuvées pâles, le rosé retrouve des couleurs
-159. Edouard Philippe à vélo : « Le groupe n’a pas voulu suivre mon itinéraire et nous sommes partis à l’opposé »
-160. Ce 11 juillet où une station spatiale s’est précipitée sur la Terre
-161. Quiz. Est-ce que tu viens pour les vacances ? 12 questions à mettre dans vos valises
-162. On a testé le Mercedes VLE, le luxueux van électrique pour des vacances en business class
-163. L’émouvante histoire de Brigitte Lecordier, voix mythique de Son Goku depuis quarante ans
-164. Notre recette ultra-simple d’encornets à la coriandre et au citron vert
-165. Canicule : la France suffoque, Paris et une vingtaine de départements voient rouge
-166. Marion refuse d’utiliser l’IA au travail : « Produire plus ? On produit déjà largement assez »
-167. Affaire Jubillar : les coulisses des « aveux » qui posent plus de questions qu’ils n’apportent de réponses
-168. « C’était une situation de détresse » : face à la canicule, la débrouille de la Gen Z avec les moyens du bord
-169. 12 livres de poches qui méritent d’être glissés dans votre valise cet été
-170. Aurait-on un président écolo si la présidentielle se tenait juste après l’été ?
-171. Métaphysique de la bagnole à méditer dans les bouchons
-172. Principale suspecte exécutée, ombre des services ukrainiens : « Toutes les pistes sont encore sur la table », assure le procureur général de Monaco à propos de l’attaque à l’explosif
-173. Patrick Bruel visé par une nouvelle plainte pour viol sur une mannequin de 16 ans
-174. Deep Purple, Olivia Rodrigo… Les disques à écouter ce week-end
-175. Primaire du Parti socialiste pour la présidentielle : date, candidats, montant pour voter… A quoi devrait-elle ressembler ?
-176. Magali Reghezza-Zitt, spécialiste du climat : « Aucun dirigeant ne peut dire “je ne savais pas”, ou alors il est incompétent »
-177. Dix films à voir en salle avant qu’il ne soit trop tard : « la Chaleur », « Evil Dead Burn », « Le Passage »…
-178. « New York 1997 » : l’anti-film d’action de John Carpenter
-179. « Ils ont une stratégie politique » : comment la DZ Mafia change de dimension en défiant policiers et magistrats
-180. Marine Le Pen souffrira-t-elle de sa condamnation pour détournement de fonds publics ? « Aux yeux de ses électeurs, elle n’est pas une politique ordinaire »
-181. Avec « Columbo », savourons une madeleine de Proust
-182. « Chat Control » : 10 questions pour tout comprendre à cette surveillance des conversations sur WhatsApp, Telegram et TikTok
-183. « Aux jours qui viennent » : Zita Hanrot face à l’emprise
-184. Périscolaire parisien : première condamnation pour agressions sexuelles d’un animateur
-185. Nicolas Mayer-Rossignol, numéro 2 du PS : « Je souhaite que Raphaël Glucksmann s’inscrive dans notre primaire »
-186. La pétition contre la proposition de loi légitime défense pourra-t-elle être discutée à l’Assemblée nationale ?
-187. « C’est leur baroud d’honneur » : jusqu’au bout, la droite tente de faire barrage à la loi sur la fin de vie
-188. Que nous apprend la haute couture cette saison ?
-189. Mbappé toujours plus fort, Deschamps un peu plus dans l’histoire : le bulletin de la Coupe du Monde de Trump
-190. « Ce n’est pas une crise, c’est une hécatombe » : au Festival d’Avignon, la colère monte contre les coupes budgétaires
-191. « La décision de Marine Le Pen est un pas de plus dans le défi populiste lancé contre la justice et l’Etat de droit »
-192. Mort de Lorenzo Salgado Araujo : la goutte de trop pour le Mexique face à Trump et l’ICE
-193. « Nous finirons par perdre le contrôle de l’IA ! » : Maxime Fournes, l’ingénieur militant qui veut éviter un scénario à la « Terminator »
-194. Canicule : vigilance rouge, plan Orsec « chaleurs extrêmes » et incendies, à quoi s’attendre ce week-end ?
-195. On a écouté le nouvel album des Rolling Stones et on n’y a trouvé aucune « Satisfaction » !
-196. Les cinq festivals indispensables pour savourer la musique dans un cadre de rêve
-197. La dangereuse arnaque des fausses injectrices de botox : « Elle parlait de posologies, de canules, c’était rassurant »
-198. « Nous sommes obligés de trier des enfants en danger. Alors qu’ils sont tous en danger » : une journée avec les magistrats et enquêteurs
-199. Ce soir à la télé (ou presque)
-200. Projet de loi contre le racisme et l’antisémitisme : « Il est important d’articuler le droit, sa dimension répressive et une politique publique de vivre-ensemble »
-201. Coupe du Monde : pourquoi l’équipe du Maroc est le fruit d’une dynamique politique singulière
-202. Coupe du Monde 2026 : l’équipe de France voyage dans des avions ayant servi aux expulsions de migrants par l’ICE, révèle le « Guardian »
-203. Réseaux sociaux : pourquoi la quête de la « meilleure version de soi-même » est un piège pour les jeunes
-204. Derrière la toute-puissance de la DZ Mafia, trois gamins de Marseille tombés dans l’ultraviolence à l’adolescence
-205. « Des trains pas comme les autres. Angola » : une invitation au voyage sur les rails de l’Afrique australe
-206. « La fête est finie » : Zita Hanrot et Clémence Boisnard, duo électrique
-207. France-Maroc : Ayyoub Bouaddi, le choix réfléchi d’un prodige longtemps convoité
-208. « Tueurs de dames » : le braquage le plus british du cinéma
-209. Les trucs et astuces des internautes face à la canicule : « Tu mets le blanc de Meudon sur tes fenêtres et la couverture de survie par-dessus ? »
-210. Emoi après la mort de Louisette, 93 ans, morte pendant la canicule dans un logement sans volets
-211. Horaires de travail décalés, climatisation, refuges climatiques… Cinq mesures anti-canicule adoptées par les Espagnols qui pourraient inspirer la France
-212. CNews mise en demeure par l’Arcom pour « manque d’honnêteté » après sa soirée Rachida Dati
-213. Un mannequin de Mbappé brûlé, bagarre en conférence de presse : le bulletin de la Coupe du Monde de Trump
-214. Achraf Hakimi accusé dans une affaire de viol, on vous résume le dossier
-215. Bonnie Tyler, interprète de « Total Eclipse of the Heart » et icône des années 1980, est morte à l’âge de 75 ans
-216. Existe-t-il un football de droite et un football de gauche ?
-217. Ces huit fois où le Rassemblement national réclamait une justice implacable contre les élus condamnés
-218. « Ni cocktail, ni célébration » : la droite furieuse contre un événement autour de la loi sur la fin de vie, le ministre annonce un report
-219. Violences incestueuses parentales : « Il faut créer un statut de parent protecteur »
-220. Ce que dit l’alerte « urgente » et sévère du Haut Conseil pour le Climat
-221. Eric Vuillard : « Les voyous ont une origine sociale »
-222. Michael Olise et le choix des Bleus, ou l’énigme du « Français de l’étranger »
-223. « TikTok a fabriqué une bombe psychique » : Laure Boutron-Marmion, l’avocate qui protège les jeunes des algorithmes
-224. Valérie Masson-Delmotte : « Notre société a été pensée pour un climat qui n’existe plus »
-225. La justice ordonne à la mairie LFI de Vaulx-en-Velin de retirer le drapeau palestinien
-226. Interdiction des réseaux sociaux pour les moins de 15 ans : le désaccord entre le Sénat et le gouvernement persiste
-227. Avant Marine Le Pen, ces autres leaders d’extrême droite qui bataillent contre la justice dans le monde
-228. Brandt Andersen réalise « le Passage », une œuvre bouleversante sur l’exil : « J’aimerais qu’il y ait plus de films sur ce sujet »
-229. Que peut attendre Marine Le Pen avec son pourvoi en cassation en pleine campagne présidentielle
-230. Narcotrafic : la République doit sortir du déni face à la force d’attraction des mafias
-231. Au Royaume-Uni, Nigel Farage provoque une législative partielle et se retrouve face à un candidat… avec une tête de poubelle
-232. Marine Le Pen condamnée mais candidate à la présidentielle : les réponses aux questions que vous vous posez
-233. « C’est le Super U de la drogue » : enquête sur la DZ Mafia, un clan tout-puissant à la violence sans limite
-234. « Chamouxland, la reconstruction » : Camille Chamoux et sa joyeuse bande en feu
-235. DZ Mafia, anatomie d’un cartel
-236. « Bookish » : Mark Gatiss dans les pas de « Sherlock Holmes » au cœur du Londres de l’après-guerre
-237. « Samba » : Charlotte Gainsbourg et Omar Sy réunis par Nakache et Toledano
-238. De Gaulle et Mbappé : même combat contre le RN ?
-239. Les Rencontres économiques s’opposent au RN et à LFI, Pierre Moscovici monte un groupe de travail… Retrouvez les indiscrétions du « Nouvel Obs »
-240. Lionel le messie, le FBI et Haaland (pas) à vendre : le bulletin de la Coupe du Monde de Trump
-241. « Quand on imagine Carnac, on imagine la magie celtique… Ben vous allez être déçus… »
-242. « Le rêve américain met en compétition plusieurs visions d’un même endroit » : entretien avec Marshall Ganz, le professeur qui a conseillé Obama et Mamdani
-243. Qui est François-Noël Buffet, le sénateur LR proposé comme défenseur des droits, qui suscite déjà des résistances ?
-244. « Les poutres ont commencé à se courber » : Que sait-on du gratte-ciel qui s’affaisse à New York ?
-245. Donald Trump annonce la fin du cessez-le-feu entre l’Iran et les Etats-Unis, les bombardements reprennent
-246. « La gestion de Trump consume beaucoup d’énergie » : à Ankara, un sommet de l’Otan chorégraphié dont Erdogan veut sortir gagnant
-247. Le 7 juillet, cette étrange journée pour le Rassemblement national à l’Assemblée
-248. Face à Trump, la nouvelle vague démocrate est portée par des candidats socialistes
-249. « Les data centers sont toujours plus grands » : Lou Welgryn, l’activiste qui dénonce la démesure des projets d’IA
-250. Condamnée mais candidate à l’Elysée : Marine Le Pen, la miraculée, tente le passage en force
-251. Macron en Syrie : « Pour Al-Charaa, la France est un allié de plus qui a l’avantage d’être ni de la région, ni américain »
-252. Un animateur parisien relaxé pour agressions sexuelles sur neuf enfants de maternelle
-253. Festival d’Avignon : avec « Uma Luz Cordial », Carolina Bianchi explose les limites du supportable
-254. Affaire Jubillar : son nom était Delphine Aussaguel
-255. « La Chaleur », « Evil Dead Burn », « le Passage »… Les films à voir (ou pas) cette semaine
-256. « La Chaleur » : Stéphane Demoustier dresse avec brio le portrait implacable d’un grand enfant à la dérive
-257. « Evil Dead Burn » : un film bien gore où Souheila Yacoub incarne une scream queen très convaincante
-258. « Le Passage » : un film tragique et réaliste sur l’exil qui ne peut pas laisser impassible
-259. « The Fin » : une dystopie cauchemardesque convaincante, dans les Corées réunifiées
-260. « Enfants de Palestine. Deux histoires de Cisjordanie » : un jeu et des archives pour dire l’horreur de la tragédie
-261. « Une voleuse, une délinquante » : la gauche étrille Marine Le Pen après sa condamnation pour détournement de fonds publics
-262. « Seule la vie » : l’histoire émouvante d’un grand écart, d’une vie de clowns à l’épreuve du deuil
-263. « L’Ecologie des sentiments » : une jolie comédie burlesque qui déborde d’idées poétiques
-264. Motion de censure des écolos : en arrière-plan, un rapprochement avec LFI
-265. « Coup de foudre à Notting Hill » : la comédie romantique culte avec Hugh Grant et Julia Roberts
-266. « Microstar » : une comédie superficielle sur le désir d’ascension sociale à l’heure des réseaux sociaux
-267. « L’Agent secret » : Wagner Moura magnétique dans le grand retour de Kleber Mendonça Filho
-268. Ira, ira pas ? Marine Le Pen face au dilemme d’une candidature à la présidentielle sous bracelet électronique
-269. Condamnation de Marine Le Pen : est-il possible de faire une campagne présidentielle avec un bracelet électronique ?
-270. « Globocide » : peut-on juger ceux qui rendent la planète inhabitable ?
-271. Louis Aliot, Nicolas Bay, Julien Odoul… Le détail des peines infligées aux dix coprévenus de Marine Le Pen lors du procès en appel
-272. Face au mastodonte Bolloré, de nombreuses maisons d’édition indépendantes de gauche très fragilisées
-273. Pourquoi la Russie cible la Pologne pour déstabiliser l’Otan
-274. Attaque à l’explosif à Monaco : le corps de la principale suspecte retrouvé dans la banlieue de Kiev
-275. La Belgique se paye Trump, la sénatrice paraguayenne s’enfonce dans la honte : le bulletin de la Coupe du Monde de Trump
-276. Marine Le Pen reste candidate à la présidentielle, malgré sa condamnation à un an ferme sous bracelet électronique
-277. « Nous sommes prisonniers d’une vision purement sécuritaire du risque incendie » : pourquoi la France est aussi vulnérable aux feux
-278. Canicule et dette climatique : la France est au pied du mur
-279. Même la presse internationale a les yeux rivés sur le sort de Marine Le Pen
-280. Proposition de loi de légitime défense pour les forces de l’ordre : un « symbole » ou le risque d’une « atteinte au droit à la vie » ?
-281. Emmanuel Macron sain et sauf après des explosions à Damas, en Syrie, où il est en visite
-282. « La vulnérabilité ne prend pas de vacances » : face aux fortes chaleurs, les associations sur le pont pour aider les personnes sans-abri
-283. Après sa sortie raciste envers Kylian Mbappé, Celeste Amarilla réclame des excuses au joueur
-284. « Le jour où j’ai eu honte d’être éducateur »
-285. « Chaque femme, chaque enfant est à risque » : Alexandra Geese, l’eurodéputée qui a fait interdire les IA qui « déshabillent »
-286. Les partis arabes, faiseurs de roi des prochaines élections en Israël ?
-287. « Il faut sauver le jeu vidéo » : pourquoi la fin des disques suscite la colère des joueurs
-288. La solitude de Solenn face à la canicule : « J’ai tout anticipé mais mon compagnon a été imbuvable »
-289. Qui est Folarin Balogun, le joueur des Etats-Unis au cœur d’un scandale à la Coupe du Monde ?
-290. Comment la motion de censure sur la canicule a tourné au désaveu pour Olivier Faure, le chef devenu frondeur du PS
-291. Marine Le Pen, hors course pour 2027 ? Les scénarios possibles du 7 juillet
-292. Au festival d’Avignon, Rébecca Chaillon appelle au « gros remplacement » avec « la Parabole du seum »
-293. L’Etat contre le droit : pourquoi la présomption de légitime défense pour les policiers est dangereuse
-294. Le bloc-notes de Jérôme Garcin : la fille de Jean Rochefort nous bouleverse et la Comédie-Française s’éclate
-295. « “Moi Diplomate !” Le monde de François Hollande » : un documentaire éclairant sur un quinquennat marqué par les crises
-296. La série « Putain de chat ! » baigne dans un humour décapant
-297. La série « House of the Dragon » agace tellement qu’elle en devient presque comique
-298. Avec cette dissolution à Gaza, le Hamas veut envoyer un signal « symbolique » à Donald Trump
-299. Canicule : sommes-nous tous « traumaculés » ?
-300. Terminator, mangeur de cœur, élastiques à cheveux… 10 choses à savoir sur l’attaquant norvégien Erling Haaland
-301. La Maison-Blanche joue les arbitres, Neymar à la retraite : le bulletin de la Coupe du Monde de Trump
-302. « Le filet de sécurité social devra être renforcé pour absorber ce choc qu’est l’IA »
-303. Y aura-t-il une hausse du taux du livret A début août ?
-304. Les hommes en jean sont-ils les grands oubliés de la canicule ?
-305. Trump, Balogun et la Fifa : on vous résume le scandale qui frappe la Coupe du Monde
-306. Cédric Jubillar reconnaît avoir tué son épouse Delphine Aussaguel et veut collaborer avec la justice
-307. Qui était Delphine Jubillar ? Portrait de la victime oubliée d’un féminicide présumé
-308. « La grève de la faim est un levier efficace » : Michaël Trazzi, le Français qui réclame une pause dans la course à l’IA
-309. Rima Hassan à la veille de son procès pour apologie du terrorisme : « Je me suis sentie trahie par mon pays »
-310. En meeting à Paris, Edouard Philippe se dévoile : « Je vais vous parler de moi »
-311. Retour de la canicule, anniversaire des Etats-Unis, victoire des Bleus contre le Paraguay… Les cinq infos à retenir du week-end
-312. « Franco, le dernier dictateur » : le long règne du « Caudillo »
-313. « The Plastic Detox » : le plastique, c’est pas fantastique pour notre santé
-314. L’IA peut-elle rivaliser avec les meilleurs mathématiciens ?
-315. « Buried », avec Ryan Reynolds : un cercueil, un téléphone et 90 minutes d’angoisse
-316. Question pratique : ça va durer encore longtemps, cette Coupe du Monde de foot ?
-317. Edward Carpenter et George Merrill : l’histoire d’amour inimaginable entre un intellectuel et un ouvrier dans l’Angleterre victorienne
-318. David Grossman, en 2003 : « Nous ne vivons pas nos vies. Nous survivons entre deux catastrophes »
-319. Faites entrer l’accusé Œdipe : enquête sur le plus vieux cold case de l’histoire
-320. Deux bateaux coulés, 150 secours mobilisés… Ce que l’on sait de l’incendie dans le Vieux-Port de Marseille
-321. Très attendu au Festival d’Avignon, Julien Gosselin offre avec « Maldoror » une éblouissante leçon de ténèbres
-322. Le fonds Albert Camus, composé de centaines de documents, entre dans les collections nationales
-323. La France se sort des griffes paraguayennes, le président américain est attendu à l’accueil : le bulletin de la Coupe du Monde de Trump
-324. « Terrorisme masculiniste : l’alerte du renseignement intérieur français » : quand la haine des femmes devient une menace
-325. Canicule : petites et grandes arnaques pour des consommateurs en quête de climatisation
-326. Les démocrates comparés à des « communistes », des feux d’artifice XXL… Ce qu’il faut retenir des 250 ans des Etats-Unis
-327. Comment la protection solaire est entrée dans la skin care quotidienne
-328. Sicile, Tokyo, vanlife… Ces 3 livres qui donnent envie de prendre le large
-329. Bad Bunny à Paris : cette pièce de théâtre en trois actes qui célèbre Porto Rico est déjà le concert le plus ambitieux de 2026
-330. Canicule : le sud de la France en première ligne, le reste du pays sur ses talons
-331. Canicule et charge mentale : « Je m’occupe de rafraîchir la maison alors que mon conjoint dort encore »
-332. Ce que Céline Dion glissera (peut-être) dans sa valise cet été
-333. Jacques Iᵉʳ et George Villiers : quand le roi d’Angleterre flashe sur un homme et en fait sa « douce épouse »
-334. Les médecins du travail consciencieux, bêtes noires des patrons, il y a 50 ans dans « le Nouvel Obs »
-335. « Quand allez-vous prendre au sérieux la parole des enfants ? » Colère et détermination dans le cortège parisien contre les violences sexuelles
-336. L’Ukraine mène une attaque sur la région de Saint-Pétersbourg et dément la chute d’une ville revendiquée par Poutine
-337. « Comancheria » : un épatant Jeff Bridges dans un néo-western de gangsters
-338. « La Petite Cuisine de Mehdi » : un délice de comédie sur les racines et les mensonges
-339. « Nismet » : Philippe Faucon face aux violences intrafamiliales
-340. Qui est Michael Olise, le passeur décisif des Bleus qui illumine la Coupe du Monde de Football ?
-341. Festival Off d’Avignon : cinq conseils pour s’y retrouver parmi les 1 800 spectacles
-342. Redressement fiscal de 22,5 millions d’euros pour Bernard Arnault
+142. Incendies : après une nuit stable en Gironde, le début « d’une course contre la montre » avant la canicule
+143. L’affaire Grégory, une enquête maudite qui dure depuis quarante-deux ans et un espoir qui demeure de lever le mystère
+144. « Beaucoup décident, au premier regard, que je ne suis pas compétent » : Yassin, 33 ans, fait beaucoup plus jeune que son âge
+145. Marine Le Pen soutenue par Elon Musk : « Il voit dans l’extrême droite l’outil parfait pour punir cette Europe insolente »
+146. Incendies dans le Sud-Ouest, attaque meurtrière à la gay pride de Berlin, Barbara Butch sur scène… Les cinq infos à retenir du week-end
+147. « Mister Nobody contre Poutine » : un documentaire entre la dénonciation à la Michael Moore et « le Cercle des poètes disparus »
+148. « Le sel de la terre » : le film le plus à gauche des années 1950
+149. « Magnificat » avec Karin Viard : un film méditatif et très inattendu
+150. Fake news sur Brigitte Macron : le couple présidentiel face à une audience décisive contre l’influenceuse Candace Owens
+151. Dans la bande de Camille Chamoux, cette joyeuse troupe qui vit comme « une famille dysfonctionnelle réussie »
+152. « Le Temps des fous » : un documentaire dense sur la folie à travers les siècles
+153. « Qu’elle brûle en enfer ! » : Ingrid Bergman et Roberto Rossellini, un amour qui révulse l’Amérique des années 1950
+154. Paul Ricœur, en 2000 : « On n’en termine jamais avec la mort »
+155. Japon ou Corée : qui remporte le match des thrillers ?
+156. Feux en Gironde : le point sur l’incendie monstre désormais « à 15 km » de l’agglomération de Bordeaux
+157. Interné contre son gré en psychiatrie, Jonathan Boismard raconte : « On soigne moins qu’on ne gère chimiquement »
+158. Emile Zola, ce grand précurseur du vélo : « Je reviens de mes 15 à 20 kilomètres totalement rafraîchi »
+159. « Charles biétry, son dernier match » contre la maladie de Charcot
+160. Ce que l’on sait sur l’attaque homophobe qui a fait un mort et 16 blessés à la gay pride de Berlin
+161. Notre sélection de six boissons sans alcool et artisanales
+162. « Je crois toujours au pouvoir de l’amour » : Barbara Butch remonte sur scène, une semaine après son concert interrompu à Grenoble
+163. « Un objet parfaitement magique » : pourquoi ce qui se passe sous le capot de la voiture fascine tant
+164. Qui est Allan Brunon, l’élu insoumis de Grenoble, radical et ambitieux, à l’origine de l’affaire Barbara Butch ?
+165. Hart Island, l’île où New York enterre depuis 150 ans les oubliés du rêve américain
+166. Prune et Sasha, son toy boy de 27 ans : « Quand je dis qu’il est russe, on me regarde comme si je couchais avec l’ennemi »
+167. Ce que Brigitte Macron glissera (peut-être) dans sa valise cet été
+168. Ruth Williams et Seretse Khama : l’histoire d’amour qui a défié l’apartheid
+169. « Cet homme est dangereux » : Robert Hersant, à la tête d’un groupe de presse en « expansion inouie », il y a 50 ans dans « le Nouvel Obs »
+170. Inde : le mouvement des « cafards » triomphe de Modi, qui sacrifie son ministre de l’Education
+171. « Incendies, innover pour mieux lutter » : un documentaire d’une actualité douloureusement brûlante
+172. « Euphoria » : le cauchemar d’une jeunesse américaine
+173. Qui sont les « dark wokes », ces militants américains de gauche à l’ironie décapante ?
+174. « Tip Top » : entre comédie grinçante et cauchemar rigolard
+175. « La première femme que j’ai aimée » : la brève idylle entre Juliette Gréco et Miles Davis qui finit en fiasco
+176. Les clubs de poésie montent sur scène : « Préférez-vous entendre “le Sonnet du chou-fleur” ou “le Sonnet du whisky” ? »
+177. Face à la menace IA, Wikipédia veut toujours plus de diversité
+178. « J’ai tout de suite vu ce couple » : cette photo marquante des incendies en Gironde racontée par son auteur
+179. Pourquoi Proust ne nous déçoit jamais en vacances
+180. Dans « Celles qui lisent », le long combat des femmes pour le droit de lire
+181. Valentin Raffali, le jeune chef qui veut « qu’on reconnaisse ce qu’on a choisi sur la carte »
+182. L’amour franco-allemand a donné lieu à d’incroyables histoires : celle de Herbert et Reine sera découverte après leur mort
+183. Canicules : « Nous allons devoir apprendre à habiter autrement », explique le géographe Guillaume Faburel
+184. Neipa is the new IPA : notre sélection de quatre bières aromatiques
+185. « Miss Maggie » : quand Renaud charge la masculinité toxique en écrivant sur Thatcher
+186. En Gironde, les incendies se rapprochent de Bordeaux : évacuations, renforts... le point sur la situation
+187. Ce 25 juillet où la Grande-Bretagne n’a plus été une île
+188. Notre tour de France des expositions de l’été à découvrir en 10 étapes
+189. Raphaël Glucksmann à la ferme : « Il s’avère que les animaux de Daniel ne sont pas des moutons mais des chèvres »
+190. Cette salade fraîche et parfumée de nouilles froides et radis est à tester absolument
+191. Incendies : « Il n’y a pas de conscience écologique qui se réveille au cœur des flammes »
+192. Que sont les « Fiertés rurales », cette pride des campagnes où l’on croise Aurore Bergé et Bernard Cazeneuve ?
+193. Cinq podcasts qui vous plongent au cœur d’histoires intimes
+194. Double bug dans la matrice lors d’une virée sur les réseaux sociaux
+195. « Une fusée, c’est complexe, mais pas si compliqué ! » : ces quatre entreprises françaises qui investissent dans l’espace
+196. « The Hawk » : le jour où Will Ferrell a cessé d’être drôle
+197. « C’est la science qui décide » : la fausse concession de la loi d’urgence agricole sur l’acétamipride
+198. « Les plaines agricoles brûlent désormais avec la même vitesse et la même intensité que les forêts » : comment les paysages français favorisent les incendies XXL
+199. Dix films à voir en salle avant qu’il ne soit trop tard : « De la Comédie-Française », « l’Odyssée », « Sur la route d’Omaha »...
+200. « L’Attachement » : Valeria Bruni-Tedeschi et Pio Marmaï bouleversants de sensibilité
+201. Comment les nouvelles mairies RN s’attaque de front à la culture
+202. « Babysitter » de Monia Chokri : une satire jubilatoire de l’ère #MeToo
+203. « L’Enfer du dimanche » d’Oliver Stone : quand le football américain devient politique
+204. DZ Mafia : pourquoi le maire d’Alès, Christophe Rivenq, est-il devenu une cible ?
+205. La région de Madrid sous la menace « du pire incendie » de son histoire
+206. Pour Bally Bagayoko, maire LFI de Saint-Denis, Barbara Butch « a raison » de porter plainte
+207. Cartes des incendies en France, comment voir où se trouvent les feux actifs ?
+208. « Déception, pas de savon » : peut-on noter Verdun sur Tripadvisor ?
+209. Qu’est-ce qu’un « feu convectif », ce phénomène qui inquiète en Gironde et dans les Landes
+210. « On nous considère enfin comme des personnes à part entière » : dans les Landes, des détenues purgent la fin de leur peine dans une ferme bio
+211. Incendie en Gironde : toute la presqu’île du Cap-Ferret en cours d’évacuation
+212. Par où commencer quand on n’a jamais écouté The Strokes (même pas « Last Nite ») ?
+213. Les 8 conseils de la médecine pour garder un microbiote intestinal en bonne santé
+214. « Il est la preuve vivante de l’intégration du clitoris dans les manuels de médecine » : Prune et Victor, son toy boy de 29 ans
+215. Pourquoi les hommes ont-ils fréquenté les bordels jusque dans les années 1970 ?
+216. « L’idéologie de la Chine, c’est la volonté de prendre une place de plus en plus importante dans le monde »
+217. Barbara Butch a aussi porté plainte contre « Omerta » : quel est ce média réactionnaire et russophile fondé par Régis Le Sommier ?
+218. En Iran, Donald Trump est désormais dans « un engrenage sans fin qui contredit de front ses engagements »
+219. « Gabart, quand gagner ne suffit plus » : un passionnant documentaire sur le Géo Trouvetou des mers
+220. « Personne n’est à l’abri » : qui sont les 6 000 morts de la canicule ?
+221. « La Voie du serpent » : Damien Bonnard dans le thriller le plus étrange de Kiyoshi Kurosawa
+222. Dans le meurtre de Thomas à Crépol, comment la justice justifie d’avoir finalement retenu la circonstance raciste
+223. Vers une « échelle de Richter » des incendies : « Cet indicateur permettra de savoir quelles forêts protéger en priorité »
+224. « Eternité » : Audrey Tautou dans une étonnante rêverie sur le temps
+225. TotalEnergies fait grincer des dents la gauche en doublant son bénéfice, porté par la guerre au Moyen-Orient et
+226. Alès, vidéo, nouvelles menaces… On vous résume les derniers jours de la DZ Mafia
+227. Vrai-faux départ de Monique Barbut : le ministre de l’Intérieur n’aurait jamais été traité comme la ministre de l’Ecologie
+228. Après le vrai-faux départ de Monique Barbut, Agnès Pannier-Runacher réagit : « Si elle a obtenu des garanties, ça fait partie du jeu »
+229. Barbara Butch va porter plainte contre LFI et l’extrême droite pour provocation à la haine
+230. Intelligence artificielle : après le temps de la fascination, voici venu le temps du doute
+231. « Nous vivons l’un des étés les plus froids du reste de notre vie » : de Bart Simpson aux plateaux tv, itinéraire de la petite phrase de la canicule
+232. Le phénomène de l’intestin poreux, le signal d’alerte d’un microbiote qui se détraque
+233. L’Amérique rurale contre les « data centers » : « Ici, Google et consorts pensaient ne pas rencontrer de résistance »
+234. « Je risque de la prison alors que je fais une action de santé » : les associations en lien avec les usagers de drogues fragilisées par la loi Ripost
+235. La non-démission de Monique Barbut est bien pire que ne l’aurait été son silence
+236. « Martha My Dear » : Paul McCartney a-t-il caché l’aveu d’un adultère derrière cette ode à sa chienne ?
+237. « J’ai vrillé. Je l’ai attrapée par le cou » : les dits et les non-dits de Cédric Jubillar à la justice
+238. Dans « Pieds nus et culottés », « le monde est bien plus gentil qu’on peut l’imaginer »
+239. Cette colère qui monte contre l’intelligence artificielle : « L’IA fait courir des dangers extrêmes à court terme »
+240. La fronde anti-IA
+241. « Le Petit Blond de la casbah » : le retour d’Alexandre Arcady à Alger
+242. L’arrivée de François-Noël Buffet comme défenseur des droits, jugé « rigide et caricatural », inquiète en interne
+243. « Une pluie sans fin » : un thriller chinois d’une noirceur fascinante
+244. Les Pays-Bas vont interdire les produits venant des colonies israéliennes
+245. Canicule : 5 764 morts en excès constatés pendant l’épisode de juin, selon Santé publique France
+246. Incendies : plus de 2 250 hectares brûlés, 500 personnes évacuées… Où en est la situation dans le Var ?
+247. Les questions qui se posent après la mort de Daniel Siad, rabatteur présumé du pédocriminel Jeffrey Epstein
+248. Crédit social, censure : « La surveillance en Chine est bien plus compliquée qu’un épisode de “Black Mirror” »
+249. Face à l’atroce banalité de l’inceste, et si c’était toujours le bon moment d’agir ?
+250. « Est-elle trop vieille pour toi ? » : les derniers mystères du duo maléfique Epstein-Brunel
+251. La nourriture ultratransformée, cet ennemi du microbiote qui ruine notre santé
+252. En Tunisie, « la principale réalisation de Kaïs Saïed est l’atomisation de la vie publique »
+253. Prune et Pablo, son toy boy de 31 ans : « Il ne sortait qu’avec des femmes plus âgées. J’étais sa cinquième MILF »
+254. Monique Barbut et sa vraie-fausse démission : huit ans après le départ de Nicolas Hulot, le décevant bilan écologique de Macron
+255. « L’Odyssée » : ces deux livres sont parfaits pour poursuivre l’été avec Ulysse
+256. Comment l’Assemblée nationale a adopté la perpétuité pour les viols en série sur mineurs
+257. L’armée américaine vire « woke » et veut payer les soins d’affirmation de genre de ses soldats
+258. « De la Comédie-Française », « Sous la route d’Omaha »… Les films à voir (ou pas) cette semaine
+259. « De la Comédie-Française » : ce film est une fabuleuse machine à gags, avec la formidable Pauline Clément
+260. « Cap Farewell » : un polar de sortie de prison un peu trop prévisible
+261. « Gavagai, et autres malentendus » : dans ce drame, Ulrich Köhler orchestre un beau mélange des genres
+262. « Sur la route d’Omaha » : le voyage déchirant d’un père dans l’impasse
+263. « Les Vacances de Golo et Ritchie » : une comédie réussie, portée par deux acolytes un peu (trop) différents
+264. « Les Madeleines » : portrait d’un dandy singulier, qui aime autant les madeleines que les jeux gays SM
+265. Enquête ouverte en France pour tortures concernant une autre « flottille pour Gaza » en octobre 2025 : ce que l’on sait
+266. « Sous le ciel de Kyoto » : un film romantique sensible, desservi par un excès de sophistication
+267. « Nightborn » : un film horrifique trop poussif sur la dépression post-partum
+268. Pour interdire les réseaux sociaux aux moins de 15 ans, il faudra contrôler… tout le monde
+269. « Mortelle randonnée » : une balade lyrique qui évoque « Sueurs froides » d’Alfred Hitchcock
+270. « Visions » : Diane Kruger, sous la glace, la lave
+271. La maison de Hitler transformée en commissariat : « Ce qui est dramatique, c’est que l’Autriche ne fait pas face à sa propre histoire »
+272. « Laurent dans le vent » : une comédie aussi absurde que réjouissante
+273. Qui est François-Noël Buffet, le sénateur LR nommé comme défenseur des droits qui suscite déjà des résistances ?
+274. Le maire d’Alès Christophe Rivenq exfiltré de son domicile après des menaces de la DZ Mafia
+275. La mairie d’Annecy accusée de vouloir étouffer une affaire de viol en achetant des milliers d’exemplaires d’un journal local
+276. Sur la perpétuité pour les viols en série sur mineurs, le gouvernement insiste pour dépasser l’opposition de la gauche
+277. Vous avez manqué nos rencontres littéraires à MOT pour Mots ? Revivez-les en podcast cet été
+278. Yaïr Golan, l’ex-général qui veut refaire parler de la gauche en Israël
+279. Tensions et coup de force à l’Assemblée : le récit d’une nuit d’adoption électrique pour la loi d’urgence agricole
+280. Retour de l’acétamipride : la revanche de Laurent Duplomb et du lobby agricole en quatre actes
+281. Londres, la ville qui tend vers le « zéro déchet »
+282. Intelligence artificielle : « Wikipédia marche sur une ligne de crête »
+283. Les secrets de l’alimentation idéale pour un microbiote intestinal en bonne santé
+284. Flatter Donald Trump, une stratégie qui ne fait que renforcer sa volonté de toute-puissance
+285. Affaire Epstein : quand Jean-Luc Brunel réclamait 50 millions de dollars à son ancien ami
+286. Le bloc-notes de Jérôme Garcin : plongée dans les mémoires de Dominique Fernandez et Serge Kaganski
+287. « Qui som » : un documentaire lumineux sur la fabrique du vivant
+288. « Les Tempêtes » avec Camélia Jordana : les fantômes de la guerre civile
+289. Climat : « La “douce France” c’est probablement définitivement fini… »
+290. Qui est Barbara Butch, la DJ attaquée à la fois par LFI et par l’extrême droite ?
+291. Après Sinouar, le Hamas mise sur Khalil al-Hayya, son homme des négociations
+292. Pierre Richard et Gérard Depardieu, tandem irrésistible dans « la Chèvre »
+293. Qui est Judit Polgár, la légende des échecs que Péter Magyar voulait voir à la présidence de la Hongrie ?
+294. Absence, scandale, moment de malaise… Retour sur la Coupe du Monde de Donald Trump
+295. « Andy Burnham est atypique pour un homme politique britannique »
+296. Incendies : environ « 40 000 hectares » brûlés en France et « 111 interpellations », annonce le ministre de l’Intérieur
+297. L’Espagne sacrée, le président américain s’invite sur la photo… Le dernier bulletin de la Coupe du Monde de Trump
+298. Les « pauses fraîcheur » de la Coupe du Monde, nouveau jackpot publicitaire pour M6 ?
+299. A la découverte du microbiote intestinal, cet ami tapi dans nos ventres qui nous veut du bien
+300. Prune et Lucas, son toy boy de 25 ans : « Une photo de lingerie le transformait en romantique du XVIIᵉ siècle »
+301. Jeffrey Epstein et Jean-Luc Brunel : les secrets d’une alliance qui a viré au règlement de comptes
+302. Finale de la Coupe du Monde : l’Espagne vient à bout de l’Argentine et décroche sa deuxième étoile
+303. Comment l’Argentine a effacé son identité noire (et comment son équipe de foot en est l’illustration)
+304. « No Other Land » : un document pour l’Histoire, au côté de ceux qui refusent de disparaître sans laisser de traces
+305. Dernière de Deschamps avec l’équipe de France, tensions à la tête de l’armée ukrainienne… Cinq infos à retenir du week-end
+306. « The Bee Gees : How Can You Mend a Broken Heart » : les rois du disco et d’une génération
+307. « Une cabine à soi » : un art de vivre minimaliste et propice à la rêverie
+308. Avec « Making of » : Cédric Kahn nous plonge dans les coulisses foireuses du 7e art
+309. Dans la bande de Pauline Clément, de « Broute » à la Comédie-Française : « On aime que nos réunions ressemblent à une cour de récré »
+310. Pourquoi tant de haine contre les notes vocales ?
+311. « La seule chose qui comptait, c’était sa main dans la mienne » : Margarete et Milena s’aimèrent à Ravensbrück
+312. Incendie en Espagne : 13 000 hectares brûlés dans un feu d’ampleur à 100 km au nord de Madrid
+313. Yves Simon en 2007 : « On prétend que le quotidien tue l’amour, je pense le contraire »
+314. Lionel Messi ne doit-il ses performances qu’à son talent ?
+315. Loi d’urgence agricole : entre Barbut et Genevard, deux lignes irréconciliables sur les pesticides et le stockage de l’eau
+316. Une finale démesurée façon Super Bowl, Messi rêve d’égaler Pelé : le bulletin de la Coupe du Monde de Trump
+317. Dans le « Portrait de Françoise d’Eaubonne, pionnière écoféministe », découvrez une militante libertaire méconnue
+318. Paul Seixas, Pauline Ferrand-Prévot, Léon Marchand… Ces autres Bleu(e)s qui pourraient nous faire vibrer cet été
+319. Dans la Sarre, cette ancienne aciérie est devenue haut lieu culturel
+320. Changement climatique : comment continuer à produire des vins frais et légers
+321. La triste histoire d’amour entre Heinrich Mann et Nelly Kröger, « la fille des rues » que Thomas Mann n’acceptera jamais
+322. Guerre en Ukraine : Kiev bombardée au lendemain d’attaques ukrainiennes contre la Russie
+323. « L’objet sacro-saint de la modernité » : comment l’avènement de la bagnole a imposé l’idée du « soi qui roule »
+324. La recette veggie, facile et originale, des boulettes aux cacahuètes landaises, façon falafels
+325. Les Etats-Unis bombardent à nouveau l’Iran, deux soldats américains tués, dégâts au Koweït… Ce que l’on sait
+326. L’Allemagne face à son passé nazi : « Les gens se retrouvent tout à coup face à des secrets de famille »
+327. Ce que Patrick Modiano glissera (peut-être) dans sa valise cet été
+328. Avec « Nathalie », Gilbert Bécaud chante l’amour universel en se tournant vers… l’URSS
+329. 11 BD sélectionnées par « le Nouvel Obs » à emporter avec vous cet été
+330. 10 vinyles idéals pour monter le son cet été
+331. Quand François Furet analyse les mémoires du fasciste français Lucien Rebatet, il y a 50 ans dans « le Nouvel Obs »
+332. Coupe du Monde : les Bleus s’inclinent face à l’Angleterre au terme d’une petite finale à rebondissements
+333. Dans « Gloria », Gena Rowlands électrise le film de John Cassavetes
+334. Prison de haute sécurité de Condé-sur-Sarthe : Darmanin sommé de faire cesser les violences et humiliations sur les détenus
+335. « Paris Police » : Autopsie d’une Belle Epoque viciée
+336. Coupe du Monde et racisme : « A travers les Bleus, c’est le modèle de société français multiculturel qui est attaqué »
+337. « Jean Valjean » : une adaptation des « Misérables » à contre-courant
+338. Ukraine : qui est Mykhaïlo Fedorov, le ministre de la Défense dont la démission provoque des manifestations de soutien ?
+339. Qui est Lupita Nyong’o, l’actrice qui incarne Hélène dans « l’Odyssée » ciblée par la fachosphère ?
+340. Simone de Beauvoir et Jean-Paul Sartre, ces précurseurs du polyamour qui ont ouvert la voie aux « Anges de la téléréalité »
+341. Visé par une enquête pour détournement de fonds publics, Edouard Philippe échoue à faire annuler le statut de la lanceuse d’alerte
 </journal>
 
 
 <journal>
 L'Express
 droite
-343. Comment une compagnie pétrolière texane liée Donald à Trump cherche à s'implanter au Groenland
-344. Iran : le guide suprême Mojtaba Khamenei appelle à venger son père
-345. Parc Astérix, Futuroscope, Walibi... Les secrets de la Compagnie des Alpes, amuseur public européen
-346. De partenaire à rival : Apple traîne OpenAI devant la justice américaine
-347. Guerre au Moyen-Orient : ce nouveau plan de l'Iran pour affronter les Etats-Unis
-348. La Casa de papel : comment Netflix a braqué le monde avec une série ratée
-349. Christian Lacroix : dans les marges d'un dessinateur compulsif
-350. Guyane : quand le rhum devient un enjeu économique et social
-351. Entre pétro-Etats et électro-Etats, cette frontière qui n’en est pas une
-352. Coupe du monde : Erling Haaland, sauveur de la famille royale de Norvège
-353. Amiral Pierre Vandier : "La Russie est indéniablement en phase de réarmement"
-354. Facebook, Instagram : Bruxelles s'attaque au design "addictif" des réseaux sociaux de Meta
-355. Canicule : quand la ruée sur les climatiseurs rappelle la dépendance de l'Europe à la Chine
-356. Raphaël Glucksmann : il se rêvait en Kennedy, il est rattrapé par le fantôme de Xavier Bertrand
-357. Ventes de livres : Freida McFadden devrait être la femme de l’été
-358. Pourquoi les canicules à répétition risquent de nous faire vieillir plus vite
-359. L’Allemagne arrache un accord avec Donald Trump pour obtenir des missiles Tomahawk
-360. Sommet de l’Otan : Recep Tayyip Erdogan embarrasse les dirigeants avec un cadeau insolite
-361. "Face à la canicule, le projet de loi logement fait fausse route" : l'alerte de cinq spécialistes
-362. Canicule : le gouvernement déclenche un plan Orsec inédit face aux chaleurs extrêmes
-363. Monaco, Etat de droit : ce que le "silence" de la France veut vraiment dire, par Bertrand Mathieu
-364. Donald Trump menacé par un complot iranien : l'avertissement d'Israël au président américain
-365. Viticulture régénérative : la nouvelle révolution des vignes
-366. Projet de loi agricole : "Il n’y a pas de meilleure façon de relancer la bataille de l’eau"
-367. "On dit de Vincent Bolloré qu'il est difficile de lui refuser quoi que ce soit" : son portrait dans L'Express en 1987
-368. Dominique Bussereau : "Face aux canicules, le vrai sujet n'est plus l'alerte, mais la capacité à agir vite"
-369. Otan : ce que le sommet d'Ankara a changé pour l'Europe
-370. Un satellite pour détecter les armes nucléaires dans l'espace ? L'idée innovante d'un chercheur du MIT
-371. L'Italie expulse deux attachés militaires russes pour espionnage
-372. Le mois de juin a été le plus chaud jamais enregistré en Europe occidentale, selon l'institut Copernicus
-373. République démocratique du Congo : comment l'épidémie d'Ebola pourrait profiter aux rebelles du M23
-374. Référendum sur l'immigration : pourquoi la mesure phare du RN pour 2027 se heurterait à un mur
-375. Ce profil qui vous distinguera des autres à l’ère de l’IA, par David Brooks
-376. "La diplomatie était condamnée dès le départ" : les médias américains perplexes face à la stratégie de Trump en Iran
-377. Dans les coulisses de la tribune "Zapper Bolloré" à Cannes : communication, coups de pression et divisions
-378. Le duel "Farage - Tête de poubelle" qui fascine le Royaume-Uni depuis deux jours
-379. "Agiter l’épouvantail du facho pour faire monter LFI" : Radio Nova, les dessous d’un virage militant
-380. L'adversaire rêvé de Jean-Luc Mélenchon, le SMS d'Eric Ciotti à François Hollande
-381. Confrontée aux attaques ukrainiennes, la Russie interdit les exportations de diesel
-382. Missiles Patriot pour l'Ukraine : les limites du feu vert de Donald Trump
-383. Pour améliorer la qualité des soins, réduisons le nombre de services chirurgicaux, par le Pr Alain Bernard
-384. Bac 2026 : chers lycéens, Raymond Aron n’est pas aussi "chiant" que vous le pensez
-385. Guerre en Iran : nouvelle nuit de frappes après les menaces de Donald Trump
-386. Ruinart, Canard-Duchêne, Bollinger : trois visions du Champagne de demain
-387. Présidentielle 2027 : la stratégie de Marine Le Pen, entre gain de temps et pression sur la justice
-388. Pour plus de pluralisme dans les médias "mainstream", par Anne Rosencher
-389. Comment Vincent Bolloré a bâti son empire médiatique
-390. Quand l'économie du bien-être produit du mal-être : la toxicité infinie des réseaux sociaux
-391. Derrière la candidature de Marine Le Pen, les ambitions contrariées de Jordan Bardella
-392. Au sommet de l'Otan, Donald Trump fait de l'Espagne sa nouvelle cible
-393. "Marine, c'est Marine" : dans le bassin minier, des électeurs RN prêts à tout pardonner à leur candidate
-394. Ukraine : ces sanctions de plus en plus utilisées par Volodymyr Zelensky contre ses opposants
-395. Donald Trump envisage de rouvrir à la Turquie l’accès aux F-35, malgré les sanctions américaines
-396. La guerre des détroits aura bien lieu - Notre série d'été
-397. Détroit de Taïwan : le passage maritime qui pourrait faire vaciller le monde
-398. Comment Donald Trump a dynamité le sommet de l'Otan
-399. Guerre en Ukraine : "Varyag", cette nouvelle brigade de drones "impressionnante" déployée par la Russie
-400. Frappes sur l’Iran : les troublantes failles du ciblage de l’armée américaine
-401. Marine Le Pen, candidate miraculée à la présidentielle de 2027
-402. Donald Trump et le cessez-le-feu en Iran : "En ce qui me concerne, c'est terminé"
-403. Avalanche de CV à la DGSE, un polytechnicien à la tête de la Direction du renseignement militaire
-404. Marine Le Pen condamnée mais candidate à la présidentielle : "un risque considérable" vu de l'étranger
-405. Frappes américaines en Iran, riposte de Téhéran : la trêve vacille au Moyen-Orient
-406. Etats-Unis : accusé de viol, Graham Platner perd le soutien de ses alliés démocrates
-407. Quand le beaujolais s’habille aussi en blanc
-408. Marine Le Pen : comment son pourvoi en cassation pourrait se retourner contre elle
-409. Malouines : derrière le feu mal éteint de la guerre, des enjeux géostratégiques vertigineux
-410. Le Lafayette Fellowship, une bourse pour former la future élite américaine francophile
-411. "Que se passera t-il si le RN arrive au pouvoir ?" : la présidentielle obsède déjà le Parlement européen
-412. De la prison au palace : "Privilèges" ou le choc social en vitrine, par Christophe Donner
-413. Comment le Vatican a bâti l'un des plus anciens réseaux d'espions
-414. Marine Le Pen, la candidate miraculée : comment elle veut reprendre la main au RN
-415. Marine Le Pen candidate à la présidentielle, récit du jour le plus long
-416. Marine Le Pen condamnée, mais candidate : la victoire du RN est-elle inéluctable en 2027 ?
-417. Présidentielle 2027 : Marine Le Pen annonce être candidate, malgré sa condamnation en appel
-418. Peter Ticktin, l'ami de jeunesse de Donald Trump qui veut le pousser à déclarer l'état d'urgence électoral
-419. Marine Le Pen condamnée : quand la justice fait intelligemment de la politique
-420. Après le scandale financier, Nigel Farage retourne devant les électeurs
-421. Présidentielle : Edouard Philippe est-il trop sérieux pour l'emporter en 2027 ?
-422. Chine : pourquoi Cai Qi est devenu l'homme clé de Xi Jinping
-423. "Xenia Fedorova était furieuse" : la bascule idéologique de CNews racontée de l’intérieur
-424. Arnaud Teyssier : "De Gaulle éprouvait une sorte d'angoisse au sujet de la France et de son destin"
-425. Donald Trump lance une dérégulation historique des armes, et son fils pourrait en profiter
-426. Face aux provocations de Donald Trump, l'Italie de Giorgia Meloni fait le choix de l'indifférence
-427. Hakan Fidan, le maître espion turc qui pourrait succéder à Erdogan
-428. Marine Le Pen condamnée : pourquoi elle pourrait quand même se présenter à la présidentielle
-429. Au Quai d’Orsay, Jean-Noël Barrot recase quatre de ses proches conseillers
-430. Bernard Arnault et Polytechnique : merci au Rockefeller français ! Par Eric Chol
-431. Explosion à Monaco : une femme soupçonnée d'être impliquée retrouvée morte près de Kiev
-432. Affaire Lyhanna : repenser la justice impose de repenser le rôle du juge, par Matthieu Bourrette
-433. Iran : les funérailles de Khamenei, un "spectacle" indécent au service de la vengeance
-434. Emmanuel Macron en Syrie : des explosions à Damas près de l'hôtel du président français
-435. Sommet de l'Otan : le rapport de force se rééquilibre entre l'Europe et Donald Trump
-436. Gaza : le Hamas annonce céder le pouvoir, mais laisse de côté la question de son désarmement
-437. Accord commercial Etats-Unis - Canada - Mexique : l'autre match que l'Amérique risque de perdre
-438. Les séries qui ont fait l'Europe - Notre série d'été
-439. Rosé, art et hôtellerie : les nouveautés de l'été
-440. Jugement décisif pour Marine Le Pen et son avenir politique : les trois scénarios possibles
-441. "Elle est disponible 24h/24" : l’IA va-t-elle bientôt remplacer les coachs en entreprise ?
-442. Sommet de l'Otan : "Les Etats-Unis sont perçus comme un fournisseur d'armes non fiable"
+342. Inflation : pourquoi le boom exponentiel de l'IA risque d'être le futur casse-tête du budget 2027
+343. France - Allemagne : il est urgent de purger la relation de son immaturité émotionnelle, par Jérémie Gallon
+344. Bouchehr, la centrale nucléaire qui traverse toutes les crises de l'Iran
+345. "Tomber en faillite, ce n’était pas possible" : la transformation d'Orpea racontée par son patron
+346. Bordeaux : l'incendie en Gironde continue de se rapprocher de la ville, l'évacuation "pas à l’ordre du jour"
+347. "Il m'épargne" : Jean-Luc Mélenchon et Matthieu Pigasse, les coulisses d'une étrange amitié
+348. "Vladimir Poutine pourrait risquer une escalade avec l'Europe dès à présent" : la mise en garde de Carlo Masala
+349. Meta est accusé d’avoir piraté des milliers de contenus pornographiques pour entraîner ses IA
+350. Un incroyable périple sur trois continents : comment la Pologne a sauvé son or des griffes d'Hitler
+351. Attaque à Berlin pendant la marche des fiertés : la piste d’un attentat islamiste privilégiée
+352. Roumanie : trois drones russes détruits en trois jours, la tension monte en mer Noire
+353. Féminin sacré : les vraies raisons d’un retour en force, par Mathilde Berger-Perrin
+354. Pourquoi les aliments ultra-transformés nous rendent-ils malades ? Retour sur une controverse scientifique
+355. Vins : Provence, un vignoble pluriel
+356. Pologne : le parti conservateur PiS implose après l'exclusion de Mateusz Morawiecki
+357. De Marine Le Pen à Bernard Cazeneuve : pourquoi veulent-ils tous le retour du septennat ?
+358. Richard Wike : "Les Etats-Unis peuvent rétablir leur image, mais la tâche sera plus ardue que jamais"
+359. Défense : en Allemagne, le gouvernement divisé sur la stratégie à adopter en matière de drones
+360. "Sous le soleil", la série française qui a conquis le monde et fâché le patronat russe
+361. Etats-Unis : les licenciements au sein du renseignement américain s'accélèrent
+362. Inde : le mouvement des "Cafards" obtient la démission du ministre de l'Education
+363. Incendies : des moyens militaires supplémentaires engagés face au feu "XXL" en Gironde, l'A400M déployé
+364. Moyen-Orient : pourquoi la menace houthie représente un défi de taille pour l’armée américaine
+365. Le vrai geste écologique pour la France serait de construire des data centers, par Charles Gorintin
+366. Provence, le vignoble où le rosé est devenu un art de vivre
+367. Etats-Unis : pourquoi J.D. Vance se retrouve sous le feu des critiques de son propre camp
+368. Italie : le ministre de la Défense propose un rôle de conseiller à Mykhaïlo Fedorov, limogé par Volodymyr Zelensky
+369. A Varsovie, une exposition décrypte la lutte des surréalistes contre le fascisme
+370. Emile Servan-Schreiber : "Ce n'est pas parce qu'il y a des dollars en jeu que Polymarket fonctionne"
+371. Israël et l'Europe en instance de divorce : "Il y a maintenant un fossé dans l'opinion"
+372. Guerre en Ukraine : la Roumanie abat pour la première fois un drone au-dessus de son territoire
+373. Incendies en France : Emmanuel Macron en appelle à l'aide européenne
+374. Donald Trump et les droits de douane : "Si on lui ferme la porte, il passera par la fenêtre"
+375. La Russie contrainte d'importer du carburant après les attaques ukrainiennes contre ses raffineries
+376. Médicaments anti-obésité : la bataille entre Novo Nordisk et Eli Lilly vire à l'affrontement judiciaire
+377. Moyen-Orient : l'ombre de l'Iran derrière les attaques des Houthis en mer Rouge
+378. De Hamlet à Cyril Hanouna : ce que le Trivial Pursuit dit du déclin de la culture G
+379. De pro-Kremlin à pro-Ukraine : l'étonnant revirement de l'influenceuse Maga Laura Loomer
+380. Ces jeux de société qui racontent l’époque - Notre série d'été
+381. Nucléaire : l'accord de Donald Trump avec l'Arabie saoudite suspendu à la reconnaissance d'Israël
+382. Nucléaire de quatrième génération : "La France doit accélérer et laisser une place au privé"
+383. Guerre en Iran, départ de plusieurs membres : l'Opep entre en "mode survie"
+384. Santé : la prévention, ce véritable échec des politiques publiques
+385. "On enterre les projets les uns après les autres" : le grand malaise franco-allemand sur la défense
+386. Ekaterina Schulmann : "En Russie, le commandement militaire a intérêt à voir mourir ses propres soldats"
+387. Pourquoi le maire de New York Zohran Mamdani ne pourra pas faire arrêter Benyamin Netanyahou
+388. A Béziers, le projet controversé du premier campus de "médecine chinoise" en Europe
+389. Automobile : pourquoi Mercedes pourrait faire les frais de la rivalité entre les Etats-Unis et la Chine
+390. Vladimir Poutine, bunkerisé mais bien informé : au Kremlin, la paranoïa atteint des sommets
+391. Un "combat acharné" en vue : aux Etats-Unis aussi, la fin du changement d'heure fait débat
+392. Comment Napoléon voyait les Etats-Unis, la Russie et l'Europe : "ll ne cherchait pas à être empereur du monde"
+393. Au RN, la candidature de Marine Le Pen rebat les cartes : "Bien sûr, c'est elle qui a le dernier mot"
+394. Moonshot AI : le prodige chinois que Washington accuse d'avoir copié Anthropic
+395. Bientôt des frappes américaines au Mali ? Cette intervention que l'administration Trump étudierait
+396. Comment l'Europe a édulcoré le nouveau train de sanctions contre la Russie
+397. Des millions de dollars et des SMS rédigés par IA : le plan d'Israël pour reconquérir l'opinion américaine
+398. En manque de soldats, la Russie élargit encore le recrutement des criminels
+399. Comment la DZ Mafia installe son emprise à Alès : "Soit vous acceptez, soit vous vous faites rafaler"
+400. Santé mentale au travail : ce que la Suède a compris et que la France ignore encore
+401. "En Iran, Donald Trump est pris à son propre piège" : la charge de son ex-stratège John Bolton
+402. Si la Russie attaquait l'Europe : les cinq scénarios redoutés par les experts
+403. Hongrie : l'appel de Viktor Orban à "résister" contre  la "tyrannie" de Péter Magyar
+404. Guerre en Iran : le Pentagone revoit à la hausse le coût de ses opérations
+405. Interdiction des réseaux sociaux pour les moins de 15 ans : la France, cheffe de file en Europe
+406. "Il met son travail au service de notre ligne" : Johann Chapoutot, l’historien préféré de LFI
+407. Iran : la "Montagne de la Pioche", le site nucléaire enfoui que Donald Trump menace de frapper
+408. De Fatty à "DTF St. Louis" : une histoire de la grosseur au cinéma
+409. Royaume-Uni : "Il sera difficile pour Andy Burnham d'éviter, à terme, des hausses d'impôts"
+410. Nucléaire : cet accord entre Donald Trump et l'Arabie saoudite qui inquiète déjà
+411. Mer de Chine : cet incident qui ravive les tensions entre Pékin et Manille
+412. Monique Barbut, la ministre qui ne voulait pas l'être : "Je veux juste rentrer chez moi"
+413. Un nouvel ambassadeur français à l'Otan, le RN briefé sur la défense à Matignon
+414. Tensions entre Paris et Téhéran : l'Iran dément avoir maltraité deux diplomates français
+415. Ukraine : sous la pression de la rue, Volodymyr Zelensky limoge le commandant en chef de l'armée
+416. "Un nouveau tournant dans la guerre" : pourquoi l'Ukraine frappe le géant russe du commerce en ligne Wildberries
+417. Décentralisation : la recette d'Andy Burnham pour la France
+418. Piraterie, contrebande et désastre écologique : le détroit de Malacca, talon d'Achille de l'ogre chinois
+419. Guerre en Iran : de New York à Téhéran, le retour de flamme de Donald Trump
+420. Victor Manuel Rocha, l’espion cubain qui a infiltré les Etats-Unis pendant quarante ans
+421. Frappes en Iran : ce rapport américain qui met en doute la stratégie de Donald Trump
+422. Les philosophes, nouvelles stars de l'IA ? Pourquoi il faut se méfier de l'emballement médiatique
+423. Droits de douane : Donald Trump menace de relancer la guerre commerciale avec le Canada
+424. Sanctions européennes contre la Russie : le 21e paquet bloqué par les intérêts nationaux
+425. Plus secret qu'un service secret : le FSO, bras armé de Vladimir Poutine
+426. "Narendra Modi, démission !" : en Inde, le "Parti des cafards" défie le pouvoir
+427. Royaume-Uni : John Healey, le choix surprise d'Andy Burnham pour gérer les finances du pays
+428. Cette scène du film "L’Odyssée" que tous les dirigeants devraient méditer, par Nicolas Brault
+429. Jonas Pardo : "Malgré le déni de LFI, Barbara Butch est bien victime d'une campagne de harcèlement antisémite"
+430. Randonner à Val d'Isère : des promenades familiales aux itinéraires de haute montagne
+431. "Pour réussir, le manager doit devenir un superficiel compétent" : la leçon de management d'Henry Mintzberg
+432. "Cela profitera à beaucoup de femmes" : en 1978 naissait Louise Brown, premier "bébé-éprouvette"
+433. "Une thérapie peut vous aider" : l'Allemagne, un modèle de lutte contre la pédocriminalité
+434. Concert interrompu de Barbara Butch : la défaite morale des Insoumis
+435. Yémen : les Houthis annoncent un blocus maritime de l'Arabie saoudite
+436. Erin Sikorsky : "La Russie a compris comment exploiter les phénomènes météorologiques extrêmes"
+437. Andy Burnham vu par la presse britannique : un "politicien Heineken" dont "les bonnes ondes ne suffiront pas"
+438. Une GPA qui mène à la démission : en Allemagne, l'affaire Jens Spahn offre un argument en or à l'extrême droite
+439. Le parking de Jacques Chirac : ces réunions clandestines qui ont changé la présidentielle de 1995
+440. Guerre au Moyen-Orient : la Jordanie, nouvelle cible de choix de l'Iran
+441. Royaume-Uni : Andy Burnham devient le septième Premier ministre britannique en dix ans
 </journal>
 
 
 <journal>
 Marianne
 gauche
-443. Vacances ultraconnectées, le calvaire des partenaires d'Instagrameurs : "C'est l'occasion de créer de nouveaux contenus"
-444. "Si Napoléon a Paris avec lui, elle a toute l’Europe avec elle" : Germaine de Staël, portrait d'une féministe libérale avant l'heure
-445. GPA, fin de vie... On a lu pour vous "Peut-on ne pas être progressiste ?"
-446. Le logo qui dit tout : comment Gianni Infantino et la Fifa ont transformé la Coupe du monde 2026 en marque
-447. Le procès Le Pen comme si vous y étiez
-448. Finalement, Balzac était-il de gauche ou de droite ?
-449. Frédéric Masquelier : "Le vrai problème avec l'automatisation, c'est qu'elle centralise mécaniquement"
-450. À Rome, des affiches racistes datant de la Seconde Guerre mondiale confrontent l'Italie à son passé
-451. "Un crime doublé d'un sacrilège" : le meurtrier d’Assia, retrouvée démembrée à Paris, condamné à 27 ans de prison
-452. Appel à témoignages : avez-vous vécu un drame pendant la canicule ? Racontez-nous cette épreuve
-453. Louis, Lola, Nahel...et les autres : quand l'importance des crimes est dictée par le tribunal médiatique et politique
-454. "Au RN, c’est un des seuls qui bosse" : Julien Sanchez, nouveau chef d’orchestre du parti pour la présidentielle
-455. Glucksman, Attal, Philippe...? Lequel de ces candidats rendrait la canicule moins pénible ?
-456. Fadila Mehal : "Le football est devenu le miroir des rivalités géopolitiques et des fractures identitaires"
-457. "La Petite Maison dans la prairie", nouvelle version sur Netflix, est-elle vraiment "wokisée" ?
-458. " 'Camping' est un grand film de gauche" : aux Flots Bleus, François Ruffin en campagne aux côtés de Fabien Onteniente
-459. Transports, Crous...Cette si chère gratuité
-460. "Elle était ma source de force" : les témoignages poignants de la famille d’Assia face à son mari meurtrier
-461. "Pendant la canicule, à Paris, c’était l’autogestion", rapporte un haut fonctionnaire de l'Éducation nationale
-462. Frédéric Taddeï : "Pourquoi je ne suis pas candidat à la présidentielle"
+442. Start-up nation et désillusion : "Doctolib expose les données des Français à un gouvernement américain radicalisé"
+443. "Des journaux d’une grande vénalité n’ont reculé devant rien" : Stavisky, le suicide qui fit vaciller la République en 1934
+444. Caroline Vigneaux : "Avec Aya Nakamura, c’est beau de voir une langue qui bouge"
+445. La marche des fiertés de Berlin visée par un  "attentat terroriste islamique", le suspect toujours en fuite
+446. Cadrages libidineux, PPDA et gags lourdauds : quand "Promotion canapé" traitait (maladroitement) le harcèlement sexuel
+447. Loin des mégafeux de Gironde et du Var, un dimanche grec par temps d’apocalypse
+448. De "Disco Elysium" à "Zero parades" : un studio de jeu vidéo anticapitaliste comme  ZA/UM peut-il survivre à son succès ?
+449. "Jusqu'au jour du procès, j'avais des flashs" : plaider dans des affaires pédocriminelles, un traumatisme pour les avocats
+450. Quinze ans de souvenirs et de noirceurs : retour au bois de Boulogne avec Stella Rocha, la reine de l'allée
+451. "Faire face au vide que laisse le football quand il s’arrête"  : de "Il Fenomeno Mandanda" au blues post-poteaux
+452. "Tout était destiné à ce que j’ai fait ce jour-là" : Christian Craighead, héros de l'attentat de Nairobi
+453. Vous en avez ras-le-bol de la SNCF et des trains en retard en France ? Attendez de voir l'Allemagne !
+454. Donald Trump offre-t-il à l’Arabie saoudite les moyens de devenir une puissance nucléaire ?
+455. Festival d’Avignon 2026 : "Le Schpountz", "En finir avec Eddy Bellegueule"... Nos coups de cœur et nos coups de griffe
+456. Canadair, Air Tractor, Black Hawk… Face aux mégafeux, la France en appelle à ses voisins européens
+457. Quelle part d’Ursula von der Leyen sommeille en vous ? Faites le test !
+458. Maria Callas ou une mouette ? La Banque centrale européenne propose de nouveaux graphismes pour ses futurs billets
+459. Gabriel Attal, son clan, la cocaïne et "Vanity Fair" : "Ça donne l’image d’une caste parisienne qui vit en autarcie"
+460. Enfants dans une voiture à Yerres : une mère accuse la Protection maternelle et infantile de réaction tardive
+461. "La conquête de l'ordinaire" de Jérémy Sebbane : chronique de la fin de l'innocence
 </journal>
 
 
 <journal>
 La Croix
 gauche
-463. Coupe du monde 2026 : en Suisse, Gianni Infantino fait l’unanimité contre lui
-464. Départs en vacances : « Même nos loisirs ont appris la langue de la performance »
-465. Sur le terrain, le RN tente de défendre la candidature de Marine Le Pen
-466. Marche : « Sur un sentier, j’ai découvert le lieu qui m’a fait grandir »
-467. Canicule : des départs en vacances sous la chaleur ; 37 départements en rouge dimanche
-468. Après les Philippines et Taïwan, le typhon Bavi fait trembler la Chine
-469. La France élève le « ministre des Affaires étrangères » du Vatican au grade de commandeur de la Légion d’honneur
-470. Guerre en Ukraine, jour 1599 : onze blessés à Kiev après une attaque de missiles russes
-471. Guerre au Moyen-Orient, jour 134 : Donald Trump menace de « détruire » l’Iran ; frappe sur le Liban
-472. Sans le bac, ils inventent un autre chemin : « Quand je ne sais pas faire, je vais apprendre »
-473. À Cuba, les panneaux solaires font bouclier contre les coupures de courant
-474. Fraternité Saint-Pie-X : un schisme choquant mais inévitable pour les lecteurs de « La Croix »
-475. « Le Feuilleton d’Hermès », 2e épisode inédit : où un mystérieux visiteur séduit Maïa
-476. Les inégalités continuent de se creuser malgré des niveaux de vie qui augmentent
-477. À Bollywood, le nationalisme hindou impose ses scénarios
-478. Festivals : « L’art en plein air porte une promesse sociale et politique, celle de l’art pour tous »
-479. Été 2026 : piochez dans notre sélection de romans et revivez le siècle passé
-480. Coupe du monde 2026 : L’Espagne écarte la Belgique et rejoint la France en demi-finale
-481. Dix conseils sur l’usage de l’IA tirés de l’encyclique de Léon XIV
-482. Canicule : comment les festivals s’adaptent à la nouvelle donne climatique
-483. Cuisine : la recette des barres glacées de yaourt grec
-484. Handicap : Éléonore Laloux, l’élue « déléguée à la transition inclusive et au bonheur »
-485. « Une porte ouverte sur l’imaginaire » : pourquoi la mythologie grecque passionne toujours les jeunes générations
-486. Ne rien préférer à l’amour du Christ. Fête de Saint Benoît, patron de l’Europe
-487. Dieselgate : la justice britannique tranche en faveur des constructeurs
-488. Guerre en Ukraine, jour 1598 : ce qu’il faut retenir de la situation vendredi 10 juillet
-489. Guerre au Moyen-Orient, jour 133 : l’Iran écarte toute « reddition »… Le bilan du vendredi 10 juillet
-490. Nigeria : les forces de l’ordre libèrent des dizaines d’élèves et leurs professeurs
-491. Tiers-lieux : le gouvernement met fin à la structure nationale de soutien à ces espaces
-492. Lumière sur ce discret groupement d’entreprises, créé après la crise des gilets jaunes
-493. Mariann Budde, évêque épiscopalienne américaine : « Nous puisons notre courage les uns dans les autres »
-494. La tapisserie de Bayeux est arrivée au British Museum : « L’engouement des Britanniques est paradoxal »
-495. « Au nom des plus fragiles » : des évêques interpellent les députés avant le vote sur la fin de vie
-496. Incendie dans les Pyrénées : un homme soupçonné d’être un incendiaire bientôt jugé
-497. Attentat à Monaco : en Ukraine, les regards se tournent vers les services secrets
-498. L’Afrique du Sud sommée par ses voisins de mettre fin aux manifestations xénophobes
-499. Périscolaire parisien : première condamnation d’un animateur pour agressions sexuelles
-500. Chine, Irak, Mexique… Pourquoi les tempêtes de sable et de poussière atteignent des niveaux record
-501. « Plus une goutte d’eau au robinet » : à Bamako, les pénuries d’eau et d’électricité épuisent la population
-502. Pour les syndicats, le droit du travail aussi doit s’adapter aux canicules
-503. Résultats Tour de France 2026, étape 7 : le Belge Tim Merlier triomphe au sprint à Bordeaux
-504. « Le congé de solidarité écologique est une solution pour aider à l’adaptation face au changement climatique »
-505. En Irak, des montagnes de dollars saisies dans une vaste opération anticorruption
-506. Transport aérien : la Répression des fraudes interdit à Volotea d’augmenter le prix des billets après achat
-507. Incendie mortel dans le sud de l’Espagne : « Comme si une bombe tombait sur nos têtes »
-508. De « simples mensonges » : relaxe pour le fidèle menteur qui a soutiré 230 000 € à de vieux prêtres
-509. Festival d’Avignon 2026 : « Mon frère », ode à l’égalité face au handicap
-510. « Abouna, tu peux me prêter 300 dollars ? » : journal de bord d’un prêtre dans un Liban en guerre
-511. Au Brésil, la famille Bolsonaro se déchire en public, à quelques mois de l’élection présidentielle
-512. Mort de Jean-Marie Petitclerc : une commission indépendante pour faire la lumière sur la vie du salésien
+462. DIRECT. Incendies : le feu toujours pas maîtrisé en Gironde ; situation « stable » durant la nuit
+463. « Feu contenu», « feu fixé »… Tout comprendre au langage des pompiers pour parler des incendies
+464. Incendies : A400M, drone, équipes médicales… La mobilisation d’ampleur inédite de l’armée
+465. « Le combat contre la misère est un combat pour la paix »
+466. Rencontres d’Arles : « Au Ghana, la photographie a été un outil du récit national après l’indépendance »
+467. Guerre en Ukraine : attaque meurtrière en Russie ; Zelensky au Royaume-Uni
+468. Attentat à la Pride de Berlin : le suspect présumé tué par la police
+469. Pédagogie de la graine, pour comprendre le Royaume. Commentaire de l’Évangile du lundi 27 juillet
+470. « On a le sentiment d’être en état de siège » : récit de quatre jours sous la menace du brasier en Gironde
+471. « Le saint patron de l’Italie avait quelque chose à me dire » : Charles Wright s’élance sur la terre de François d’Assise
+472. Tour de France 2026 : la 5e symphonie de Tadej Pogacar
+473. « Il faut continuer à se battre pour pouvoir exister » : après l’attentat à Berlin, le choc de la communauté LGBT
+474. Incendies en Gironde : digue humaine
+475. « On s’en remet à Dieu » : en Cisjordanie, la crainte d’une nouvelle flambée de violence
+476. Tour de France 2026
+477. A400M : dans les coulisses de la transformation de l’avion militaire en pompier du ciel
+478. « Saint-Étienne-du-Rouvray n’oublie pas » : 10 ans après l’assassinat du père Hamel, la fraternité au cœur des commémorations
+479. « Au nom du père Hamel, Roseline et Nassera » sur france.tv : le dialogue comme seul remède
+480. Incendies : Léon XIV prie pour les victimes en France et en Espagne lors de l’Angélus
+481. Notre-Dame de Paris : les nouveaux vitraux seront posés cet automne
+482. En Inde, la révolte des « cafards » contraint le pouvoir de Narendra Modi à reculer
+483. Zones coupe-feu, drones, satellites... Comment la Grèce se prémunit contre les incendies hors normes
+484. Détroit de Bab Al-Mandab : « On peut craindre une aggravation de la crise énergétique »
+485. Face aux incendies, une prière « humble » et « audacieuse » dans la cathédrale Saint-André de Bordeaux
+486. Au Brésil, sur les pas de son père, Flavio Bolsonaro se lance dans la course à la présidentielle
+487. Incendies : alerte aux particules fines en Nouvelle-Aquitaine, Madrid confrontée au « pire » feu de son histoire
+488. Faux intermédiaires, usurpation d’identité… Les familles de soldats russes morts ciblées par les escrocs
+489. Procès en béatification du père Jacques Hamel : où en est la cause au Vatican ?
+490. Livres biographiques ou films de famille : pourquoi les récits familiaux séduisent de plus en plus
+491. Les « châteaux cathares » classés au patrimoine mondial de l’Unesco sous le label de « forteresses royales »
+492. Les plages du Débarquement enfin inscrites au patrimoine mondial de l’Unesco
+493. Allemagne : dans la Ruhr, « les églises pantoufles » au cœur de la biennale Manifesta 16
+494. Jardin : l’Anisodontea « El Rayo » n’a pas peur de la chaleur
+495. « Le sang de Jacques Hamel n’a pas été versé en vain »
+496. « Un ancrage réel » à l’ère d’Internet : comment les grands-parents continuent de transmettre
+497. Un poème pour la route : « Seigneur, donne à chacun… »
+498. « Vous êtes toujours vivant parmi nous » : à Saint-Étienne-du-Rouvray, des pèlerins dans les pas du père Hamel
+499. Résultats Tour de France 2026, étape 20 : L’Équatorien Richard Carapaz vainqueur à l’Alpe d’Huez
+500. Entre évacuations et départs de trains maintenus, les voyageurs face aux incendies en Gironde
+501. Guerre en Ukraine, jour 1613 : ce qu’il faut retenir de la situation du samedi 25 juillet
+502. Guerre au Moyen-Orient : Tensions en Cisjordanie et en mer Rouge. Le bilan du samedi 25 juillet
+503. Marche : « Ce mois de marche, sans rien en poche, m’a débarrassé du superflu »
+504. La Loire à contre-courant : « Le Larzac de l’eau », ce combat oublié pour un fleuve vivant
+505. Marie-Paule Belle, interprète de "La Parisienne", est décédée
+506. À Bordeaux, le répit et l’inquiétude pour les évacués des incendies
+507. À la tête du « Yeni parti », Özgür Özel, espère séduire une nouvelle génération de Turcs
+508. Mariage : mes enfants ne sont pas invités, dois-je y aller ?
+509. « Être ensemble a apaisé le mal du pays » : comment la guerre ramène la diaspora iranienne au bercail
+510. Tunisie : les médias toujours plus muselés face à un pouvoir qui ne tolère pas la critique
+511. À Avignon, lumière sur 5 artistes femmes qui résistent avec rage et poésie
 </journal>
 
 
 <journal>
 Ouest-France
 droite
-513. Irak: face aux coupures d’électricité sous 45 °C, des centaines de manifestants se mobilisent en pleine vague de chaleur
-514. Trail. Pommeret et Courtney Dauwalter triomphent à nouveau sur la Hardrock 100 !
-515. Tour de France. La 9e étape sera réduite de trente kilomètres en raison de la canicule
-516. Tour de France. Le Breton Baptiste Veistroffer élu équipier de la semaine
-517. Football. La Fédération allemande et Jürgen Klopp ont trouvé un accord après la Coupe du monde ratée de la Mannschaft
-518. CARTE. Canicule : depuis combien de jours la pluie n’est-elle pas tombée dans votre commune ?
-519. Entre auto-gestion et mise en garde de la préfecture, la free party de 1 500 personnes suit son cours dans le Morbihan
-520. REPORTAGE. Canicule dans les quartiers prioritaires : « Je reste assise dehors jusqu’à 2 h du matin »
-521. Endurance WEC. 6 Heures de São Paulo. Alpine annonce la couleur
-522. QUIZ. Testez votre culture générale en 20 questions
+512. « Ingérence », missions «  njustifiées »… Pourquoi l’Iran a convoqué Pierre Cochard, l’ambassadeur de France à Téhéran ?
+513. Le prix des timbres et des colis augmentera de 6,73 % en moyenne début 2027, annonce la Poste
+514. Une plage de cinéma. À Audierne, de sensibles « Petits arrangements avec les morts »
+515. Concerts gratuits et guinguette : les Dimanches au bord de l’Orne font leur retour tout le mois d’août à Sées
+516. Pourquoi les frères Goncourt étaient champions du monde de l’Envie et de la médisance littéraire
+517. Inédit, imprévisible… Le pyrocumulonimbus, cet « orage de feu » qui rend les flammes incontrôlables en Gironde
+518. Haute-Loire : les pompiers mobilisés pour un incendie… qui était en fait un barbecue
+519. Incendies : à l’ouest de Bordeaux, des sites sensibles sous haute surveillance
+520. Il tue sa petite amie en roulant ivre avec une voiture aux pneus très abîmés
+521. Dans les coulisses des zoos : il conçoit les enclos des animaux en reproduisant « leur environnement naturel »
 </journal>
 
 
 <journal>
 Europe 1
 droite
-523. Vietnam : 15 morts dans le chavirement d'un bateau touristique
-524. Tour de France 2026 : le Belge Tim Merlier double la mise à Bergerac
-525. Départs en vacances : un pic de 940 km de bouchons sur fond de canicule
-526. Coupe du monde 2026 : décès de Jayden Adams, joueur de l'équipe d'Afrique du Sud au Mondial
-527. Une tonne de cocaïne saisie en mer : un Brésilien et deux Boliviens mis en examen à Paris
-528. «C'est l'histoire qui s'écrit sous nos yeux» : le rappeur Pitbull établit un record du monde du plus grand rassemblement de faux crânes chauves
-529. Drôme : «évolution favorable» du feu, des moyens désengagés
-530. Un jeune homme tué au couteau dans le nord de Paris
-531. 20.000 foyers privés d'électricité dans le Sud-Ouest suite aux orages
-532. Chine : près de 2 millions de personnes évacuées à l'approche du typhon Bavi
-533. Parcoursup : plus de 126.000 candidats encore en attente d'une proposition
-534. Des perquisitions fin juin au département des Bouches-du-Rhône et à la métropole Aix-Marseille
-535. Venezuela : le bilan du double séisme dépasse les 4.000 morts
-536. MotoGP : Marc Marquez décroche pour la neuvième fois de sa carrière la pole position en Allemagne
-537. Championnat des nations : le XV de France s'impose contre l'Australie après à une belle deuxième période
-538. Incendies : 32 personnes suspectées d'être à l'origine de départs de feu interpellées, annonce Laurent Nuñez
-539. Le Japon réussit pour la première fois un atterrissage de fusée réutilisable
-540. Départs en vacances : déjà plus de 420 km de bouchons sur fond de canicule
-541. Incendie dans le sud de l'Espagne : évolution favorable, 6.600 hectares brûlés
-542. En cas d'élection de Marine Le Pen, «le plus probable serait qu'elle soit dispensée du port du bracelet le temps de son mandat», affirme Benjamin Morel
-543. Taxe sur les carburants : «la France est le pays qui matraque le plus les automobilistes», dénonce Pierre Chasseray
-544. En direct - Canicule : la 9e étape du Tour de France raccourcie dimanche en raison des fortes chaleurs
-545. Canicule : à Lille, les enfants peuvent suivre des cours gratuits de natation pour prévenir les risques de noyade
-546. Canicule : face aux risques d'incendies, le traditionnel feu d'artifice du 14-Juillet pourrait être annulé dans de nombreuses communes
-547. Fin de vie : Hozana, le réseau social chrétien qui envoie des prières aux députés
-548. Présidentielle 2027 : comment le RN se prépare à surmonter les accusations sur l'intégrité de Marine Le Pen durant la campagne ?
-549. Revalorisation des retraites en fonction de l’inflation : une habitude coûteuse ?
-550. Loi «Ripost» : le gouvernement reprend la main sur le texte avant le vote à l’Assemblée
-551. NBA : «Là pour rester», Victor Wembanyama prolonge son contrat «de plusieurs années» avec les Spurs
-552. En direct - Guerre au Moyen-Orient : «Venger» Khamenei est «inévitable», prévient le guide suprême iranien
-553. Wimbledon 2026 : à quelle heure et sur quelle chaîne suivre les finales dames et messieurs ?
-554. Coupe du monde 2026 : l'Espagne s'offre la Belgique et retrouvera la France dans le dernier carré du Mondial
-555. Patrick Bruel visé par une nouvelle plainte pour viol
-556. Narcotrafic : à Nantes, Amine Kessaci appelle à agir dans les écoles et les quartiers
-557. Canicule : les bals des pompiers annulés à Paris
-558. INFO EUROPE 1 – Mort de Shemseddine à Viry-Châtillon : sur fond de vide juridique, les deux derniers suspects incarcérés remis en liberté
-559. Le roi Charles a reçu le prince Harry, Meghan et leurs enfants, une première depuis 2022
-560. Tennis : Jannik Sinner bat Novak Djokovic et rejoint Alexander Zverev en finale de Wimbledon
-561. Départs en vacances : les véhicules surchargés dans le viseur des forces de l'ordre sur les autoroutes
-562. Canicule : une «légère augmentation» des passages aux urgences ces derniers jours
-563. Tour de France : aménagements d'horaires, distributions de glaçons... Comment la canicule transforme la Grande Boucle
-564. Canicule : 131 personnes sont mortes par noyade depuis le 19 juin
-565. Présidentielle : Jean Lassalle lance une cagnotte pour financer sa candidature
-566. Tour de France : le Belge Tim Merlier remporte la 7e étape au sprint à Bordeaux
-567. Corps démembré aux Buttes-Chaumont : le mari condamné à 27 ans de réclusion
-568. Guerre au Moyen-Orient : Donald Trump dit accepter de parler avec l'Iran mais que le cessez-le-feu est «terminé»
-569. 900 serpents terrifient la population dans le sud de la Chine
-570. Un homme a failli être aspiré hors d'un vol Ryanair au départ de Grèce
-571. Environ 2,5 tonnes de cannabis saisies par les douanes au Havre
-572. Incendies : qu'est-ce que l'Airbus A400M, cet imposant avion militaire qui pourrait être utilisé cet été ?
+522. «C'est rare qu'on puisse se parler directement» : l'émotion d'Eric Brocardi qui remercie un pilote de Canadair
+523. La Poste annonce une hausse de 6,73% du prix des timbres et des colis en moyenne début 2027
+524. Incendies en France : les assureurs prendront en charge les frais de relogement des personnes évacuées
+525. En direct - Guerre au Moyen-Orient : l'Iran dit avoir convoqué l'ambassadeur français pour «ingérence»
+526. Incendies : «La prévention est le parent pauvre de nos politiques publiques», déplore Othman Nasrou
+527. Othman Nasrou : «La France insoumise est l’alliée de ceux qui prônent la haine contre la République»
+528. Tour de France 2026 : une ambiance éléctrique dans la rue Lepic lors de la dernière étape de la Grande Boucle
+529. «Le feu va trop vite» : en Gironde, le travail acharné des pompiers pour protéger les habitations face à des flammes incontrôlables
+530. Etats-Unis : trois morts dans une fusillade à Seattle, un suspect arrêté
+531. Tapis de prière, livres coraniques... France terre d'asile accusée d'avoir fait entrer des objets et documents islamiques au CRA du Mesnil-Amelot
+532. Tennis : le Français Luca Van Assche remporte le tournoi d'Estoril, le premier titre ATP de sa carrière
+533. En direct - Incendies en France : «Moins» de foyers actifs en Gironde, les pompiers «toujours pas maîtres du feu»
+534. Prix des fruits et légumes : manger équilibré devient-il un luxe ?
+535. Terrorisme : des membres de Boko Haram utilisent l’intelligence artificielle à des fins militaires
+536. Incendies : venus en renfort, les gendarmes de Périgueux veillent à sécuriser les zones évacuées
+537. Tour de France 2026 : le prodige français Paul Seixas se satisfait d'une première Grande Boucle prometteuse
+538. Tadej Pogačar en jaune pour la 5e fois, Lidl-Trek leader... Découvrez le palmarès complet du Tour de France 2026
+539. Tour de France 2026 : dans une course-poursuite à suspense, Mathieu van der Poel s'impose d'un cheveu sur les Champs-Élysées, Tadej Pogacar remporte le maillot jaune
+540. Guerre au Moyen-Orient : Donald Trump laisse «de la place» pour les négociations, assure l'ambassadeur américain à l'ONU
+541. Conflit Russie-Ukraine : 10 personnes tuées dans des frappes sur des zones occupées et un village frontalier
+542. Tour de France 2026 : tracé éprouvant, virages mythiques, foule en délire... Dans la folie de l'Alpe d’Huez avec Arthur Vichot
+543. Formule 1 : Lando Norris s'impose au Grand Prix de Hongrie, les Ferrari manquent le podium
+544. Incendies en Gironde : 240 habitations détruites, dont 170 sur la seule commune du Porge
+545. Inscription à l'Unesco des plages du Débarquement : «Cela nous oblige à conserver ces lieux de mémoire», affirme Patrick Lavarde
+546. Incendies en France : «La situation demeure très défavorable», affirme Laurent Nuñez
+547. Attaque à la gay pride de Berlin : le suspect serait un partisan du groupe djihadiste État islamique
+548. Le pape Léon XIV renouvelle son appel à la paix au Proche et Moyen-Orient
+549. Crue soudaine dans le nord-ouest de la Chine : 10 morts et 23 blessés, selon les médias d'État
+550. Formule 1 : le Grand Prix de Bahreïn aura finalement bien lieu du 2 au 4 octobre prochain... mais en Malaisie
+551. Espagne : Pedro Sanchez évoque des «heures difficiles» à venir face aux incendies, mais note des évolutions «positives»
+552. La France rend hommage au père Hamel tué dans un attentat il y a dix ans
+553. «Black Panther» : Marvel annonce la sortie d'un troisième volet de la superproduction avec David Jonsson dans le rôle principal
+554. L'incendie du Var a parcouru 4.500 hectares, crainte face au mistral
+555. Les Forteresses royales du Languedoc, anciens châteaux cathares, inscrites au patrimoine mondial de l'Unesco
+556. Espagne : incendie hors de contrôle près de Valence, 15.000 personnes évacués
+557. Les plages du Débarquement en Normandie inscrites au patrimoine mondial de l'Unesco
+558. Iran : la guerre va «s'étendre encore» si les attaques américaines reprennent, prévient l'armée
+559. Incendie en Gironde : appelé en renfort, l'avion militaire A400M a réussi sa première mission de lutte contre les flammes
+560. Incendie en Gironde : dans le quartier Darwin, une salle polyvalente privée mise à disposition des personnes évacuées
+561. Dix ans de l'assassinat du père Hamel par l'État islamique : retour sur une attaque qui avait provoqué une vive émotion dans tout le pays
+562. Discrétion, déplacements ou un entre-deux : quelle stratégie vont adopter les candidats à la prochaine présidentielle cet été ?
+563. Incendie en Gironde : 42.000 hectares brûlés, 220.000 évacués, trafic autoroutier et ferroviaire perturbé
+564. Tour de France : la Butte Montmartre sera le théâtre de la dernière étape, les fans sont déjà prêts à encourager les coureurs
+565. Incendies : le commandant des opérations de secours, «chef d'orchestre» dans la lutte contre les flammes
+566. Fin de vie, loi d'urgence agricole... Le gouvernement se satisfait d'une session productive avant la trêve estivale
+567. Incendies en Gironde : en accord avec les mairies, Airbnb met à la disposition des évacués des logements gratuits
+568. En direct - Incendies : les feux ont ravagé "115.000 hectares" à travers la France depuis le début de l'année, annonce Laurent Nuñez
+569. Allemagne : une «attaque terroriste islamiste» tue une personne lors de la Marche des fiertés, l'auteur abattu par la police
+570. Incendies dans le Var : 4.000 hectares brûlés et 2.000 personnes toujours évacuées à cause de plusieurs reprises de feu
+571. Incendies : à Bordeaux, plusieurs structures se transforment en centre d'hébergement d'urgence pour les sinistrés
 </journal>
 
 
 <journal>
 France Inter
 gauche
-573. Marlene, millionnaire en quête de justice
-574. Les joies du couple 5/5 : Amour au travail
-575. Les joies du couple 4/5 : Deux papas, deux mamans
-576. Les joies du couple 3/5 : Quand #MeToo percute le couple
-577. Dernières nouvelles du sexe : 20 ans d’évolution des sexualités 5/15 : Brunch partouze ou le sexe à plusieurs
-578. Home, sweet home 1 : Nicole et Philippe, frère et sœur, sous un même toit
-579. Les joies du couple 1/5 : Un vrai couple
-580. Mon rêve d’enfant
-581. Retour au pays
-582. La médaille de l’imposture
-583. Tassiana et Ben, livreurs Uber
-584. "Gang de blacks" : enquête sur une polémique
-585. Le ravissement
-586. Des lycéens réfugiés dans la danse
-587. Affronter l’angoisse climatique
-588. La guerre de l'eau a commencé
-589. Inverser la courbe du destin 3/3 : Comment je suis devenu Abou Debeing
-590. Les hommes de la rue du Bac
-591. L'affaire Aramburú
-592. Le corbeau du Morvan
-593. Inverser la courbe du destin 3/3 : Comment je suis devenu Abou Debeing
-594. Inverser la courbe du destin 3/3 : Comment je suis devenu Abou Debeing
-595. Quand la fête tourne mal
-596. Des jeunes très verbalisés
-597. Évasion fiscale : le blues de la lanceuse d'alerte
-598. Voleuse anti-crise, ou voler pour manger bio
-599. Un monde sans visage
-600. Le bonheur de la pêche
-601. Moi, Alban, combattant français en Ukraine 3/3 : Retour de mission
-602. Rien à foot !
-603. Les juges démissionnent
-604. Dalila passe le bac
-605. Nous ne vieillirons pas ensemble
-606. Sédentaires
-607. Ouvrières, ouvriers 2/2 : Sochaux
-608. Moi, Alban, combattant français en Ukraine 2/3 : La guerre des drones
-609. Avoir 20 ans : le défi du rocher
-610. Duralex : quand les salariés sauvent leur entreprise
-611. Une année difficile
-612. Kylian cultive la différence
-613. Le "hum", ce bruit mystérieux
-614. Lui pardonner de l'avoir tué
-615. Moi, Alban, combattant français en Ukraine 1/3 : Le départ
-616. Mal de mère(s)
-617. Les liens du sang
-618. La mutinerie du Paoli
-619. Électrochocs : la mémoire en miettes
-620. Mon fils est devenu masculiniste
-621. “Pas de pédés en Vendée” : l’homophobie quand elle ne se cache plus
-622. 711 jours dans le désert
-623. Cyberattaques
-624. Nuit des musées | La beauté sauvera le monde
-625. Les Chemins de la Réussite
-626. Scandale dans le périscolaire : deux mères racontent
-627. Edith et le corbeau
-628. Comment j’ai failli devenir  un “clandé” de la DGSE
-629. Les chats de la voisine et autres histoires de voisinage
-630. Tir raciste sur des enfants
-631. L’attente des femmes
-632. AESH : accompagner tous les élèves
-633. Coordinatrices d'intimité
-634. L'agent immobilier qui revient de loin
-635. Fier.e.s de son maire
-636. Au-delà des frontières
-637. Née dans un Lebensborn
-638. Le chemin de Constance, vers Compostelle
-639. Inverser la courbe du destin 2/3 : Rania K. : Fille de Marianne
-640. Ma longue marche  1/11 : Le départ
-641. Ma longue marche  2/11 : La préparation
-642. Ma longue marche  3/11 : Les premiers pas
-643. Ma longue marche  4/11 : Les rencontres
-644. Ma longue marche  5/11 : L'avenir
-645. Ma longue marche  6/11 : Les derniers pas
-646. Ma longue marche  7/11 : Le retour
-647. Ma longue marche  8/11 : Un an plus tard
-648. Ma longue marche  9/11 : Deux ans plus tard
-649. Ma longue marche  10/11 : Trois ans plus tard...
-650. Ma longue marche  11/11 : Ma longue marche : 10 ans après
-651. Inverser la courbe du destin 1/3 : Rania K. : Une enfance heureuse au Maroc
-652. Lucie porte plainte contre ses parents
-653. Histoires extraordinaires 2/7 : Les quadruplés
-654. "Ils disent qu’à cinquante ans le cerveau ne fonctionne plus pareil" : trop vieilles pour travailler ?
-655. Les patrons sympas
-656. Café-croissant, les travailleuses du matin
-657. Chez Madame Arthur, l’envers du cabaret
-658. La puissance virile
-659. L'affaire Bendjaballah
-660. Le prix de l'essence et le coût de la vie
-661. Le Désert
-662. Retrouvez tous les épisodes sur l’appli Radio France
+572. Partir
+573. Une rando, une rencontre ?
+574. Des femmes en mer
+575. Lilian et les oiseaux
+576. L'amour sonne toujours deux fois 1/5 : Cristy et Jean-Paul
+577. La vie compliquée des gens riches : Marlene, millionnaire en quête de justice
+578. La vie compliquée des gens riches : La valeur du salaire
+579. La vie compliquée des gens riches : Cléophée : un héritage dilapidé
+580. La vie compliquée des gens riches : Moi, 21 ans, crypto-tradeur ultra riche
+581. Millionnaire avant 30 ans : Marvin, une fulgurante ascension
+582. Home, sweet home : Le choc de la coloc
+583. Home, sweet home : Elle a construit sa maison toute seule
+584. Home, sweet home : Mebarek et la force du collectif
+585. Home, sweet home : La Ménardière, nous vieillirons ensemble
+586. Home, sweet home : Nicole et Philippe, frère et sœur, sous un même toit
+587. Les joies du couple 5/5 : Amour au travail
+588. Les joies du couple 4/5 : Deux papas, deux mamans
+589. Les joies du couple 3/5 : Quand #MeToo percute le couple
+590. Dernières nouvelles du sexe : 20 ans d’évolution des sexualités 5/15 : Brunch partouze ou le sexe à plusieurs
+591. Les joies du couple 1/5 : Un vrai couple
+592. Mon rêve d’enfant
+593. Retour au pays
+594. La médaille de l’imposture
+595. Tassiana et Ben, livreurs Uber
+596. "Gang de blacks" : enquête sur une polémique
+597. Le ravissement
+598. Des lycéens réfugiés dans la danse
+599. Affronter l’angoisse climatique
+600. La guerre de l'eau a commencé
+601. Inverser la courbe du destin 3/3 : Comment je suis devenu Abou Debeing
+602. Les hommes de la rue du Bac
+603. L'affaire Aramburú
+604. Le corbeau du Morvan
+605. Inverser la courbe du destin 3/3 : Comment je suis devenu Abou Debeing
+606. Inverser la courbe du destin 3/3 : Comment je suis devenu Abou Debeing
+607. Quand la fête tourne mal
+608. Des jeunes très verbalisés
+609. Évasion fiscale : le blues de la lanceuse d'alerte
+610. Voleuse anti-crise, ou voler pour manger bio
+611. Un monde sans visage
+612. Le bonheur de la pêche
+613. Moi, Alban, combattant français en Ukraine 3/3 : Retour de mission
+614. Rien à foot !
+615. Les juges démissionnent
+616. Dalila passe le bac
+617. Nous ne vieillirons pas ensemble
+618. Sédentaires
+619. Ouvrières, ouvriers 2/2 : Sochaux
+620. Moi, Alban, combattant français en Ukraine 2/3 : La guerre des drones
+621. Avoir 20 ans : le défi du rocher
+622. Duralex : quand les salariés sauvent leur entreprise
+623. Une année difficile
+624. Kylian cultive la différence
+625. Le "hum", ce bruit mystérieux
+626. Lui pardonner de l'avoir tué
+627. Moi, Alban, combattant français en Ukraine 1/3 : Le départ
+628. Mal de mère(s)
+629. Les liens du sang
+630. La mutinerie du Paoli
+631. Électrochocs : la mémoire en miettes
+632. Mon fils est devenu masculiniste
+633. “Pas de pédés en Vendée” : l’homophobie quand elle ne se cache plus
+634. 711 jours dans le désert
+635. Cyberattaques
+636. Nuit des musées | La beauté sauvera le monde
+637. Les Chemins de la Réussite
+638. Scandale dans le périscolaire : deux mères racontent
+639. Edith et le corbeau
+640. Comment j’ai failli devenir  un “clandé” de la DGSE
+641. Les chats de la voisine et autres histoires de voisinage
+642. Tir raciste sur des enfants
+643. L’attente des femmes
+644. AESH : accompagner tous les élèves
+645. Coordinatrices d'intimité
+646. L'agent immobilier qui revient de loin
+647. Fier.e.s de son maire
+648. Au-delà des frontières
+649. Née dans un Lebensborn
+650. Le chemin de Constance, vers Compostelle
+651. Retrouvez tous les épisodes sur l’appli Radio France
 </journal>
 
 
 <journal>
 JDD (Journal du Dimanche)
 droite
-663. Santé mentale des jeunes : le paradoxe d'un droit au suicide assisté
-664. Monoprix, BCE, Electra : les cinq infos économiques de la semaine
-665. Coupe du monde : une Espagne aussi épuisante que la canicule
-666. Saint-Denis : l'élection des adjoints de Bally Bagayoko annulée pour des irrégularités
-667. Eure : une église sauvée des flammes par trois adolescent
-668. Grenoble : deux élus insoumis démissionnent et accusent Allan Brunon d'homophobie
-669. Paris : un antifa mis en examen pour un projet d’attaque terroriste contre les forces de l’ordre
-670. Ségolène Royal candidate : la voix d'Alger à la présidentielle
-671. Paris : un jeune homme tué à coups de couteau, le suspect en fuite
-672. 14-Juillet : embarquement à bord d'un hélicoptère Caracal au-dessus de Paris
-673. Canicule : qu'est-ce que le plan Orsec «chaleurs extrême» ?
-674. Corps retrouvé aux Buttes-Chaumont : un homme condamné à 27 ans de prison pour le meurtre de sa femme
-675. Porte-avions Charles de Gaulle, Véronique Sanson... Les 4 infos dont vous allez entendre parler ce week-end
-676. Chute du désir d'enfant, immigration... Une étude décortique le nouveau modèle familial français
-677. Coupe du monde : scènes de chaos à Londres après la défaite du Maroc contre la France
-678. Gastronomie : Vincent Tournayre, le chef qui séduit le monde du luxe
-679. La France, trop prudente pour innover et produire ?
-680. «J'assume de faire du spectacle» : qui est Tony Pittaro, la nouvelle voix des réseaux sociaux ?
-681. Automobile : à quoi les plaques d'immatriculation roses servent-elles ?
-682. Scandale du périscolaire : un animateur condamné à 18 mois de prison avec sursis à Paris
-683. Spiritueux : Chandon, les pionniers pétillants
-684. «L’État économise sur le réseau depuis 40 ans» : pourquoi la canicule fait dérailler la SNCF
-685. Présidentielle : Ségolène Royal annonce sa candidature à la primaire socialiste
-686. Canicule : l’heure d’un pacte entre l’État et les territoires
-687. «Elle ne se rétractera pas» : la sénatrice paraguayenne veut faire «extrader» Kylian Mbappé
-688. Fortes chaleurs : notre sélection hi-tech pour rester au frais
-689. Tourisme : notre sélection de guides pour voyager différemment
-690. Religion : Saint Camille de Lellis, la passion des malades
-691. «Il est agressif, il fait peur» : le frère du terroriste du 14-Juillet squatte un studio et menace la gestionnaire à Nice
-692. Paul McCartney, Lee Miller... Un été sous le signe de la photo
-693. Nord : une adolescente décédée en pleine célébration après France-Maroc
-694. Présidentielle 2027 : les militants PS choisissent une primaire fermée et désavouent Olivier Faure
-695. Tourisme : notre sélection de voyages pour fuir la canicule
-696. Mohamed Ali : l'homme derrière la légende
-697. Didier Deschamps après la qualification face au Maroc : «Kylian, il ne doute jamais !»
-698. Royaume-Uni : Nigel Farage face au «Comte Tête-de-poubelle» lors d'une législative partielle
-699. Coupe du monde : la France éteint le Maroc (2-0) et verra encore les demi-finales
-700. Lille : un homme d'une vingtaine d'années interpellé après trois viols visant des femmes seules
-701. Légitime défense des forces de l’ordre : ce que contient (vraiment) la loi votée à l'Assemblée
-702. Béziers : une nonagénaire ligotée sur une chaise et menacée au tournevis par deux adolescentes
-703. Agriculture : les éleveurs de volailles interpellent l'État après l'hécatombe de la canicule
-704. Angleterre : Muhammad est le prénom le plus donné pour la troisième année consécutive
-705. Vaiana, Lee Miller, Brasil 70... La sélection culture de la semaine
-706. «On s'attend à 2 000 noyades cet été» : le défi de l'apprentissage de la natation en France
-707. Rapport sur la mort de Lyhanna, Francofolies... Les 4 infos dont vous allez entendre parler demain
-708. Affaire des écoutes : la CEDH pourrait juger la requête de Nicolas Sarkozy recevable
-709. Vaulx-en-Velin : la justice exhorte à la mairie LFI de retirer le drapeau palestinien de son fronton
-710. Défense : à quoi servent encore les sommets de l'Otan ?
-711. Coupe du monde : des Paraguayens brûlent un mannequin à l’effigie de Kylian Mbappé
-712. «Sur la route de la Loire» : en selle avec le cycliste Emmanuel Ruben
+652. L'Iran convoque l'ambassadeur français pour «ingérence»
+653. Incendies : face aux actes malveillants, des militaires en renfort pour surveiller les villages évacués
+654. Incendies : la situation du feu «globalement stable au cours de la nuit» en Gironde
+655. Elefantia, l'application qui transforme les souvenirs en livre
+656. Sport : Decathlon, 50 ans de succès populaire
+657. Souvent annoncée, la fin des partis politiques n’a pas eu lieu
+658. Élodie Jolivet (Fondation de la Mer) : «Les choses progressent lentement»
+659. Feux de forêt : Macron et la politique de nos terres brûlées
+660. Emplois saisonniers : la crise du logement perdure
+661. Guerre civile espagnole : 90 ans après, la mémoire troublée
+662. Collecte des déchets : ces pêcheurs qui nettoient la mer
+663. Allemagne : qui est Abdul Ballout, le principal suspect de l'attaque de la marche des fiertés à Berlin ?
+664. Val-de-Marne : un chauffeur de bus roulant sans permis et sous stupéfiants renverse un piéton
+665. Augustin Paluel-Marmont, cofondateur de Michel et Augustin : «L’Europe est un continent exceptionnel»
+666. Guy Drut : «Je n'avais pas le droit de me dégonfler lors de la finale de 1976»
+667. Présidentielle : Bruno Le Maire ne ferme pas la porte à une candidature
+668. Équipe de France : «À Septèmes, on pense toujours à Zidane»
+669. Italie : Giorgia Meloni joue son va-tout avec sa réforme électorale
+670. Crimes graves : pourquoi il faut mettre fin à l'excuse de minorité
+671. Normandie : les plages du Débarquement inscrites au patrimoine mondial de l'Unesco
+672. Interdiction des réseaux sociaux aux moins de 15 ans : l'Australie montre déjà les limites du dispositif
+673. Algérie : l'enseignement du français recule de nouveau au profit de l'anglais
+674. Xavier Bertrand chez les Chirac, les gendarmes mobiles formés à la guerre... Les indiscrets du JDD
+675. Vacances d’été : le plan de Retailleau pour les Français qui ne partent pas
+676. Italie : le Général Roberto Vannacci, un Zemmour à galons ?
+677. Incendies : Emmanuel Macron présidera une cellule interministérielle de crise lundi à 10 h
+678. Dix ans après l'assassinat du père Hamel, sa sœur témoigne : «Une vie entièrement donnée»
+679. Attaque mortelle à la gay pride de Berlin : un suspect lié au «milieu islamiste» activement recherché
+680. Youssef Raggi, chef de la diplomatie libanaise : «Nous allons rétablir pleinement l’autorité de l’État»
+681. Cyclisme : vers un Tour de France sans succès tricolore
+682. Euthanasie : un spécialiste met en doute «la constitutionnalité du texte»
+683. Normandie : la mémoire du père Hamel célébrée dix ans après son assassinat
+684. Incendies : un A400M dans le dispositif des armées
+685. Drame de Crépol : l'avocat de deux victimes salue la reconnaissance du racisme anti-Blancs
+686. EXCLUSIF. Jean-Louis Borloo : «Le temps du travail d’équipe pour repenser la France est venu»
+687. Présidentielle : un doux fantasme nommé Lecornu
+688. Incendies : Bordeaux sous la menace des flammes
+689. Incendies : un plan d'urgence face à la catastrophe
+690. Tour de France : Pogacar en route vers une cinquième victoire
+691. La sécheresse, terreau des incendies
+692. Meurtre de Thomas : la machination de Crépol
+693. Meurtre de Thomas à Crépol : les victimes enfin entendues
+694. Baromètre CSA-Le JDD : Macron regagne en popularité grâce à l'international
+695. Racisme anti-Blancs : la circonstance aggravante du drame de Crépol enfin reconnue
+696. L'actu en bref : justice criminelle, démarchage téléphonique et record de traversées clandestines
+697. Feux de forêts : la France face à une épidémie d’incendiaires amateurs
+698. Mistral, CMA CGM, Sodexo : les cinq infos économiques de la semaine
+699. Arras : LFI annonce un hommage à Robespierre et fait scandale
+700. Interdiction des réseaux sociaux aux mineurs : quand Macron félicite le régime autoritaire du Vietnam
+701. Incendies : un pilote de Canadair juge que l’argent pour dépolluer la Seine aurait été utile
 </journal>
 
 
 <journal>
 HuffPost France
 gauche
-713. À Paris, le Parti communiste ouvre son siège climatisé au public, et veut en faire un enjeu très politique
-714. À Toulon, les marins du Charles de Gaulle retrouvent avec émotion leur famille après 166 jours en mer
-715. L’ex-finaliste de « Top Chef » Arnaud Delvenne, accusé de harcèlement sur un commis, reconnaît les faits
-716. Canicule : 37 départements placés en vigilance rouge dimanche 12 juillet, annonce Météo-France
-717. Météo : un nuage de sable du Sahara devrait rendre les prochaines nuits encore plus chaudes
-718. Clémentine Autain se retire de la primaire, et esquisse un rassemblement derrière un autre candidat
-719. Un pic à 937 km de bouchons pour les départs en vacances, en pleine canicule
-720. Coupe du monde : voici le seul supporter de la Norvège qui refuse catégoriquement de faire le « Viking row »
-721. Pitbull bat officiellement le record du monde de crânes chauves au festival BST Hyde Park à Londres
-722. Amende, prison… Déclencher un feu de forêt, même involontairement, peut coûter très cher
-723. Tondelier et Wauquiez s’écharpent (encore) sur les trains sans clim de la région Auvergne-Rhône-Alpes
-724. Erling Haaland est déjà le grand vainqueur de la Coupe du monde, et ce n’est pas qu’une question de foot
-725. Macron va bien aller soutenir l’Équipe de France aux États-Unis (mais à une condition)
-726. Coupe du monde 2026 : Lamine Yamal fait passer un message aux Bleus avant France-Espagne
-727. À Paris, les bals du 14 juillet annulés à cause de la canicule
-728. Coincés en voiture dans les bouchons ? Ces jeux sans écran amuseront toute la famille
-729. Donald Trump accuse l’Iran de vouloir le faire assassiner
-730. Avant d’allumer la climatisation à fond dans votre voiture, voici ce qu’il faut savoir
-731. Victor Wembanyama prolonge son contrat de « plusieurs années » avec les San Antonio Spurs
-732. Sur l’autoroute des vacances, vous achèterez sans doute un sandwich triangle et ce n’est pas un hasard
+702. Il n’y a pas que les incendies qui mettent à l’épreuve les pompiers
+703. Bernard Arnault signe une réponse acerbe à la série du « Monde » à son égard
+704. À Paris, plusieurs baies vitrées de la tour Montparnasse s’écrasent dans la rue
+705. Le passage du Tour de France à Montmartre, une fois de plus, a offert des images dingues
+706. En Gironde, l’incendie « globalement stable » cette nuit, mais la chaleur arrive
+707. Les incendies en France, au cœur de toutes les réunions au sommet de l’État ce lundi
+708. En randonnée, boire l’eau des rivières n’est pas une bonne idée (même avec une gourde filtrante)
+709. Incendie de Gironde : ces sites sensibles exposés au feu près de Bordeaux
+710. Il y avait un même mot dans les hommages de Macron et Lecornu au père Hamel, 10 ans après
+711. Tadej Pogacar remporte son 5e Tour de France, Paul Seixas au pied du podium sur les Champs-Élysées
+712. Attaque de la Marche des fiertés de Berlin : le suspect a été tué par la police
+713. La préfète de Gironde demande aux agriculteurs de ne pas aider les pompiers « de manière spontanée »
+714. « Papa, je te ferai honneur » : Flavio Bolsonaro se lance dans la présidentielle brésilienne
+715. Dans ces régions, ce ne sont pas les incendies mais les orages qui ont fait des dégâts
+716. Punch le petit singe a reçu bien plus de cartes d’anniversaire que vous n’en recevrez jamais
+717. Le Grand Prix de Bahreïn, annulé à cause de la guerre au Moyen-Orient, n’aura pas lieu au Bahreïn
+718. Ryan Gosling va incarner le super-héros Ghost Rider de Marvel au cinéma
+719. Pour se rendre à l’ultime étape du Tour, les coureurs n’ont pas pris leur bus habituel
+720. Dans « Black Panther 3 », David Jonsson remplacera Chadwick Boseman dans le rôle principal
+721. Incendie en Gironde : le maire de Bordeaux met en garde contre les « fausses informations » sur une évacuation
 </journal>
 
 
 <journal>
 Slate France
 gauche
-733. Un extraterrestre à tête de poubelle sera-t-il le seul adversaire de Nigel Farage dans cette élection locale?
-734. Comment font les méduses pour guérir d'une blessure en quelques minutes sans même laisser de cicatrice?
-735. J'ai lu l'autobiographie de Julien Lepers et j'ai eu de la peine pour lui
-736. Pourquoi a-t-on arrêté le cannibalisme?
-737. Fragilisée par les attaques ukrainiennes, la Russie contrainte de couper ses exportations de diesel
-738. Origines de la vie sur Terre: des chercheurs affirment qu'on se trompe depuis le début
-739. Cette nouvelle «super pilule» pourrait simplifier la vie de millions de patients cardiaques
-740. Coupe du monde 2026: dans les «smart stadiums», paie-t-on trop cher pour moins voir le match?
-741. En Ukraine, la Russie continue son «safari humain» en tuant les civils à coups de drones
-742. Des chercheurs ont filé de la cocaïne à des souris pour voir un peu ce que ça faisait
-743. Ces photos fascinantes (et inédites) d'animaux et fonds marins pour la Journée mondiale de l'océan
-744. Une mystérieuse maladie touche des touristes revenus d'une excursion de rafting dans le Grand Canyon
-745. Présidentielle 2027: comment François Ruffin s'est retrouvé marginalisé à gauche
-746. Stagiaire, elle nettoyait des toilettes spatiales: aujourd'hui elle dirige l'exploration de Mars
-747. Pourquoi les footballeurs du Mondial 2026 découpent-ils leurs chaussettes?
-748. Face aux canicules, l'État français devrait créer un service public de la fraîcheur pour l'ensemble de la population
-749. La Russie commence à perdre en Ukraine: voici les quatre scénarios que redoutent les stratèges occidentaux
-750. En ouvrant cette tombe chinoise, les archéologues ont révélé un étrange rituel oublié depuis deux millénaires
-751. Attentat à Monaco: la principale suspecte retrouvée morte, un agent du renseignement ukrainien arrêté
-752. «Ce n'est pas normal d'y travailler quand on est un enfant»: le triste piège des mines de Potosí, en Bolivie
-753. Des chercheurs ont résolu l'énigme de ce gros crabe piégé dans une toute petite bouteille
-754. En Slovénie, à la découverte du carnaval Kurentovanje, un rite chamanique pour chasser l'hiver
+722. Dans le désert, les températures augmentent tellement que les dromadaires en meurent
+723. Héritage: les enfants des baby-boomers risquent de recevoir beaucoup moins d'argent qu'ils ne l'imaginent
+724. Nids à microbes et mauvaises pour le corps: savez-vous que les tongs sont les meilleures ennemies de votre été?
+725. Des chercheurs pensent avoir trouvé l'arme ultime contre le scroll infini sur les réseaux sociaux
+726. Se mutiler volontairement pour sortir des tranchées, le pari risqué de dizaines de poilus en 1914-1918
+727. Comment des truites ont-elles atteint ce lac inaccessible dans les montagnes norvégiennes?
+728. Comment un fabricant de bonbons a accidentellement tué vingt personnes en voulant économiser du sucre
+729. Sécheresse: les Britanniques n'ont plus le droit d'arroser leur jardin et ils ne sont pas contents du tout
+730. Les gauchers votent‑ils plus à gauche? Non, cette question n'est pas si bête que ça
+731. Israël et le Liban ont signé un accord de paix... qui pourrait bien ne jamais être appliqué
+732. Ces photos fascinantes (et inédites) d'animaux et fonds marins pour la Journée mondiale de l'océan
+733. Un complément alimentaire pourrait intercepter les microplastiques avant qu'ils n'entrent dans nos cellules
+734. J'ai lu l'autobiographie de Michel Sardou et j'ai vite arrêté de compter les «red flags»
+735. Qui est la femme qui se cache derrière cette mystérieuse inscription romaine retrouvée sur un puits antique?
+736. La Biélorussie n'envoie pas ses soldats au front, mais elle aide activement la Russie à faire la guerre
+737. Un immense bonheur peut-il briser le cœur? C'est ce qui est arrivé à cette femme après le mariage de sa fille
+738. Face à l'essor des deepfakes à caractère sexuel, les ados modifient leur manière d'utiliser les réseaux sociaux
+739. Interdire les réseaux sociaux aux moins de 15 ans, c'est bien, se prémunir contre les ravages de l'IA, c'est encore mieux
+740. Une empoisonneuse en série a-t-elle tué des centaines d'hommes dans l'Italie de la Renaissance?
+741. La Russie affirme avoir conquis 2.200 km² en Ukraine cette année, la réalité est plus proche de 80 km²
+742. Inde: réprimés, les jeunes manifestants du Parti des cafards rétorquent à coup de mèmes et de vidéos humoristiques
+743. En Slovénie, à la découverte du carnaval Kurentovanje, un rite chamanique pour chasser l'hiver
 </journal>
 
 
 <journal>
 Atlantico
 droite
-755. Voilà comment l’idéologie antifasciste s'est retournée contre la démocratie en Allemagne
-756. Coupe du monde 2026 : le ballon est rond, et contrairement à l'avis de certains gardiens, il s'est très bien comporté
-757. Covid long : non, leurs symptômes ne sont pas dans la tête des patients, et voici comment changer le discours
-758. Transition énergétique : ce que les climato-anxieux et les climato-sceptiques refusent de voir
-759. La génération la plus représentée en Europe
-760. Taylor Swift lune-de-mièlise en (belle)-famille, les Kardashian adoptent Jacob Elordi; Albert et Jacques de Monaco s’envoient en l’air; Will Smith & Jada Pinkett se recollent, Harry Styles & Zoé Kravitz planifient le mariage; Britney Spears surfe son SUV
-761. Avant la grossesse : les habitudes alimentaires (mais pas que) du futur papa comptent aussi
-762. Les scientifiques comprennent enfin pourquoi votre appétit rétrécit avec l'âge
-763. Elon Musk et Mark Zuckerberg ont raté le virage de l’IA mais voilà comment ils comptent se rattraper
-764. Réservations estivales : voilà comment les canicules et le contexte international conditionnent l'été 2026 des Français
-765. RN : voilà pourquoi la décision de la Cour d’appel de Paris impacte bien plus que la présidentielle 2027
-766. PS-Place publique-Ségolène Royal : la farce tranquille
-767. Nettoyage de façade et de terrasse : pourquoi acheter un nettoyeur haute pression ?
-768. Quand la correction compte sur le siècle prochain et quand la voilure compte les secondes : c’est l’actualité juilletiste des montres
-769. La Chine envisage de restreindre l'accès à ses modèles d'IA, très convoités par la Silicon Valley
+744. « 60 % des entreprises utilisent des modèles chinois » : la vraie défaite silencieuse de l'IA américaine
+745. Cannibalisme : les pays qui ont mangé leur Premier ministre
+746. Syrie : En visite à Damas, le secrétaire général de l'ONU António Guterres, demande la levée des sanctions économiques
+747. « Abdul Ballout avait pris ses distances avec le djihadisme », se justifie la justice après l’attentat de la gay pride berlinoise
+748. Un chèque en blanc : ce que le programme économique des écologistes ne dit pas sur son coût réel
+749. IA : 10 conseils utiles pour booster votre utilisation de Claude
+750. Trump aurait-il déjà choisi Rubio plutôt que Vance ?
+751. Hausse des carburants : quelles destinations seront les gagnantes et les perdantes des déplacements contraints des français ?
+752. IA chinoises ou américaines : lesquelles sont les moins dangereuses pour vos données comme pour notre souveraineté ?
+753. Bordeaux pourrait-elle brûler ? Ce que les incendies de Hawaï, Los Angeles et ailleurs nous apprennent sur la réalité du risque encouru par la métropole girondine
+754. Feux près de Bordeaux : 200 000 personnes évacuées, Emmanuel Macron réunit une cellule de crise
+755. Alors que la Route 66 fête ses 100 ans, que célébrons-nous réellement ?
+756. La Guyane française, ce paradoxe : frontière stratégique de l’UE mais aussi la plus poreuse
+757. Poutine-Xi : le mariage sans contrat
+758. L'IA nous épuise et ce n'est que le début
 </journal>
 
 
 <journal>
 Reporterre
 gauche
-770. « Ce projet n'a aucun sens » : contre le canal Seine-Nord Europe, la mobilisation s'amplifie
-771. Sensibilité animale : travaillons à ôter nos œillères !
-772. Marche aquatique sur ordonnance : oui, la mer a des vertus thérapeutiques
-773. La brutalisation de la vie sensible nous mène-t-elle au fascisme ?
-774. Moules, escargots... 125 espèces de mollusques menacées par l'exploitation minière
-775. Protection de la nature : la loi fondatrice a 50 ans, mais « elle n'a pas suffi »
-776. La biodiversité victime de la rigueur budgétaire
-777. La pétition contre la « présomption de légitime défense » de la police recueille plus de 500 000 signatures
-778. « Vol d'eau » dans le Marais poitevin : des sabotages au profit de l'agro-industrie ?
-779. Chasse : 4 morts au cours de la saison 2025-2026
-780. 11 morts et au moins 19 disparus : un feu de forêt fulgurant endeuille l'Espagne
-781. « Ne nous oubliez pas après les canicules » : 37 000 « sinistrés climatiques » interpellent l'État
-782. « Je n'oublierai jamais » : dans les HLM, la violence de la canicule et l'indifférence des bailleurs
-783. 50 ans après la catastrophe de Seveso, « il y a autant de dioxine dans les terres qu'à l'époque »
-784. Algues vertes : la Cour des Comptes critique encore et toujours les carences de l'État
-785. Canicule et crudités : la hausse des températures entraîne celle des prix
-786. Canicule : le réacteur nucléaire de Golfech à l'arrêt pour la 2e fois cet été
-787. Une « bactérie mangeuse de chair » sur les plages espagnoles : « Les cas graves sont très rares »
-788. Anti-écolo, anti-LGBT… Qui est le futur Défenseur des droits proposé par Macron ?
-789. Loi logement : les sénateurs votent le retour sur le marché de 700 000 passoires énergétiques
-790. Juin 2026 est le mois le plus chaud jamais enregistré en Europe occidentale
-791. L'écologie selon Marine Le Pen ? Tout pour les fossiles et l'agriculture productiviste
-792. Canal Seine-Nord Europe : un chantier titanesque, dont personne ne sait à quoi il doit servir
-793. La politique climatique de la France est très insuffisante, alerte le Haut Conseil pour le climat
-794. L'acidification des océans pourrait réduire le cerveau des calmars
-795. Des Pyrénées à la Sicile, la carte des incendies en Europe
-796. Couverture de survie, papier alu… Que valent ces astuces contre la chaleur ?
-797. « C'est très rare » : le procès de Tran To Nga renvoyé devant l'assemblée plénière de la Cour de cassation
-798. Sécheresse : plus de la moitié des nappes sous les normales
-799. El Niño pourrait battre « des records » d'intensité en 2026
-800. Comment la droite instrumentalise George Sand pour relativiser la canicule
-801. Des crèmes solaires dangereuses vendues sur Shein, Temu et AliExpress
-802. Incendies, fuites... Les accidents industriels ont augmenté en 2025
-803. « C'est une improvisation totale, mais ça fonctionne » : face au feu dans la Drôme, les habitants s'organisent
-804. Bouilloires thermiques : en pleine canicule, le gouvernement « offre un énième cadeau aux propriétaires »
-805. « Nous n'avons jamais été climatosceptiques » : comment le RN a retourné sa veste
-806. « On ne va pas se flinguer la santé » : dans les salles d'escalade Arkose, des salariés en colère
-807. Corinne Morel Darleux : « Je regarde dehors, un hoquet m'étrangle, on dirait un champignon atomique »
-808. Cours d'école végétalisées : le maire de Bordeaux abandonne en pleine canicule
-809. Data center, nouvel incinérateur : les territoires pollués sont-ils condamnés à le rester ?
-810. Canicule : quand les scientifiques passent pour des « idéologues » et des « petits dictateurs »
-811. Au Liban, « c'est la vie même qui est dans la ligne de mire d'Israël »
-812. Colère agricole : seulement 15 % des contrôles de l'OFB ont visé des agriculteurs en 2025
-813. Marine Le Pen condamnée, mais éligible à la présidentielle
-814. Eaux de baignade : tous les sites testés en France sont positifs aux PFAS
-815. Des PFAS dans les fraises : 6 échantillons sur 10 cultivés en Europe contaminés
-816. « Ces incendies dépassent les capacités de lutte humaines » : face aux feux, ils plaident pour repenser le territoire
-817. Avec la canicule, les places manquent dans les funérariums
-818. Qu'est-ce que le « pesticide paradox », ce phénomène qui menace notre santé ?
-819. Le réchauffement climatique menace le dernier glacier tropical d'Océanie
-820. PFAS : même des investissements massifs ne permettraient pas de s'en débarrasser
-821. Fête nationale des États-Unis : 850 000 fusées d'artifice ont fortement dégradé la qualité de l'air
-822. « Des conditions caniculaires » de retour sur la France
-823. Lorenzo Bramanti, chercheur et défenseur des forêts animales marines, est mort
-824. Canicule : « Le gouvernement a brillé par son abandon de poste »
-825. Un « permis de tuer » : le gouvernement veut encore faciliter les tirs des policiers
-826. « Un climatiseur naturel » menacé par une LGV
-827. 50 attaques contre l'environnement : à Bruxelles, un grand saccage soutenu par l'extrême droite
-828. En pleine canicule, ils et elles se remobilisent pour le climat
-829. Savoirs effacés et noms sexistes : comment le patriarcat s'infiltre dans la botanique
+759. 12 jours de tempête au Chili : les premiers signes d'un « super Niño » dévastateur
+760. Amazon s'est installé en catimini... Les habitants l'ont appris après le début des travaux
+761. La Gironde face aux incendies : ceux qui restent, ceux qui fuient, ceux qui ont tout perdu
+762. Clôtures et forêts engrillagées : comment retrouver la liberté de cheminer
+763. « L'époque n'encourage pas la nuance » : guide « un peu bourrin » pour orienter les décideurs sur l'écologie
+764. Fumées, cendres et sidération : Bordeaux suffoque sous l'incendie de Gironde
+765. « J'ai cru que ma vie allait partir en fumée » : les grimpeurs pleurent la forêt de Fontainebleau
+766. Les rivières, des paradis rafraîchissants et instructifs
+767. « Sans notre intervention, il n'y aurait quasiment plus de busards en France » : comment agriculteurs et écologistes protègent ces oiseaux des champs
+768. « C'est démoralisant » : faute d'aides adaptées, la pêche artisanale se meurt à La Réunion
+769. La quatrième canicule de l'été attendue en France
+770. Au cœur d'un été cataclysmique, TotalEnergies annonce 9,8 milliards d'euros de profits
+771. Un projet de data center à 1,5 milliard d'euros suspendu par la justice
+772. Le retour de l'acétamipride à nouveau contesté devant le Conseil Constitutionnel
+773. La Coordination rurale appelle à désobéir aux interdictions d'arroser en pleine sécheresse
+774. Une première : la justice ordonne la destruction de 4 mégabassines illégales
+775. Le cap Ferret évacué, des milliers d'hectares en fumée : l'incendie de Gironde rappelle le cauchemar de 2022
+776. 30 fois plus d'incendies en 20 ans : la France est entrée dans l'ère du feu
+777. « Avec sa sale gueule, il est le bouc émissaire idéal » : à la rencontre du silure, le géant de nos rivières
+778. « Une honte » : 8 dauphins du Marineland d'Antibes transférés vers l'Espagne
+779. Morts de la canicule : « Le gros du problème, c'est le logement »
+780. Des quartiers populaires privés de plage dans le Finistère
+781. Perquisitions, millions d'euros demandés : un promoteur immobilier fait pression sur des associations écologistes
+782. Légitime défense des policiers : la pétition à 730 000 signatures enterrée par l'Assemblée
+783. Data centers : la consommation d'électricité pourrait doubler en 5 ans
+784. PFAS : l'Europe baisse drastiquement le seuil tolérable d'exposition aux TFA
+785. Fini la « belle saison » : l'été est devenu la saison du confinement
+786. « Monique Barbut joue aux Lego » : la réforme qui plonge le ministère de la Transition écologique dans le flou
+787. Se baigner malgré les cyanobactéries : l'expérimentation réussie des gorges du Tarn
+788. Canicule de juin : 5 764 morts en excès, un bilan inédit depuis 2003
+789. Consigne du verre : les groupes industriels reprennent la main en écartant les petites boîtes
+790. Pris d'assaut par les campeurs, ces lacs de montagne instaurent des quotas
+791. Les maisons fissurées pourraient coûter jusqu'à 500 milliards d'euros
+792. Cagnotte pour Fontainebleau : l'écran de fumée d'Emmanuel Macron
+793. Miniréacteur nucléaire : l'ASNR juge « satisfaisantes » les garanties données par la start-up Newcleo
+794. Violente tempête au Chili : El Niño s'installe en Amérique du Sud
+795. À la demande de Macron, la ministre de la Transition écologique reste à son poste
+796. Opposée au retour de l'acétamipride, la ministre de la Transition écologique démissionne... Macron la rattrape
+797. Jean-Luc Mélenchon : « Une nouvelle gauche d'action a surgi, elle est faite d'insoumis et de verts, tous écologistes »
+798. En manque de piscines, la Seine-Saint-Denis ouvre ses rivières
+799. Au pire moment, la France saborde l'Institut de recherche sur le développement
+800. Les insectes s'écrasent-ils toujours autant contre les voitures ? À vous de compter !
+801. Dangereux pour les cultures, deux scarabées japonais repérés en Alsace
+802. La forêt et ses animaux « sacrifiés » : après l'incendie, la Drôme pleure son patrimoine naturel
+803. « On ne partira pas » : des « écureuils » tentent de protéger des tilleuls
+804. Le Tour de France va longer un glacier disparu
+805. La récolte du blé est affectée par les canicules et la sécheresse
+806. « J'ai eu le réflexe de prendre mes semis, mon ordinateur et mes papiers » : après les incendies, des paysans transmettent une culture du feu
+807. « Des alliés du cancer » : les députés adoptent la loi d'urgence agricole, les opposants révoltés
+808. « La montagne devrait être un lieu à vivre, pas un parc d'attraction géant »
+809. « 45 °C sous les tentes » : Israël restreint l'accès des Palestiniens à l'eau et à la fraîcheur en pleine canicule
+810. « Je l'ai trouvé par terre à côté des serres » : les canicules laissent les paysans KO
+811. A Fos-sur-Mer, des lignes à haute tension exemptées d'évaluation environnementale
+812. Après un léger ralentissement, la fonte de la banquise arctique reprend de plus belle
+813. Barrage illégal de Caussade : la justice alourdit les sanctions contre la Coordination rurale
+814. Canicule : près de 700 000 poules pondeuses sont mortes en France
+815. Nager dans le Rhin pour aller au travail : à Bâle, le fleuve est « ancré dans le quotidien »
+816. « Vakita », un média financé par des milliardaires et des partenariats
+817. Hugo Clément, et le jeu dangereux de l'écologie « dépolitisée »
+818. Ces Bleus-là font encore trembler la planète : voici l'équipe de France des ennemis de l'écologie
 </journal>
 
 
 <journal>
 Causeur
 droite
-830. La farce du canal
-831. Marine Le Pen : liberté, liberté chérie…
-832. Dépister les élus, une curieuse idée
-833. Justice soit rendue à Alexandre Ier de Yougoslavie
-834. E. Bastié / N. Polony: désaccords souverains
-835. Déficits, dépendance olympique et gouvernance: les défis financiers de l’UWW
-836. Moira Millán, l’allumée des Andes
-837. Délit d’adultisme
-838. France-Maroc: victoire des Bleus logique mais soporifique
-839. Un constat glaçant
+819. Crépol: quand la justice n’écarte plus la thèse du «racisme anti-blanc»
+820. Dix choses que vous ignoriez sur la chanteuse Marie-Paule Belle
+821. Tour de France, tour de Babel
+822. Libido ergo sum
+823. La France de Sempé
+824. Une société peut-elle s’enrichir sans s’avachir?
+825. Kundera, retour à Brno
+826. Alfred Lombart: Hopper malgré lui
+827. Nous l’avons tant aimée…
+828. Beauté monstre
 </journal>
 
 
 <journal>
-Alternatives Économiques
+Alternatives Ã‰conomiques
 gauche
-840. François Ruffin : « Il est temps de refermer la parenthèse libérale »
-841. François Ruffin : « Il est temps de refermer la parenthèse libérale »
-842. Un travailleur uberisé peut cacher un salarié
-843. Les mots croisés d&#039;Alter Eco : « Les capitalistes l&#039;adorent »
-844. Un hommage à Michel Aglietta, et 3 autres conseils de lecture
-845. La France peut-elle faire face au risque incendie ?
-846. Un droit du travail trop tiède face aux canicules
-847. Vieillissement et règles budgétaires européennes : la drôle d&#039;équation de la Commission
-848. La véritable empreinte carbone de la Coupe du monde de football 2026
-849. Pourquoi le dérèglement climatique génère de l’inflation
+829. TotalEnergies et les superprofits : trois questions sur leur taxation
+830. Henry Ford, l&#039;antisyndicaliste aux sympathies nazies
+831. Rémi Knafou : « Dans le système touristique mondialisé, la marge de manœuvre se trouve au niveau local »
+832. Au travail, le harcèlement moral n’est pas qu’une affaire de petits chefs isolés
+833. Le génie de Zinedine Zidane à la loupe, et 3 autres conseils de lecture
+834. Les mots croisés d&#039;Alter Eco : « Popularisée par Ricardo »
+835. Pesticides, eau, élevage : comment trois lois agricoles ont défait le droit de l’environnement en un an et demi
+836. Pourquoi la police tue-t-elle proportionnellement plus de personnes issues de l’immigration ?
+837. L’accès aux vacances pour tous, un objectif délaissé par les pouvoirs publics
+838. Valérie Golaz et Bénédicte Gastineau : « Freiner la croissance démographique pour sauver le climat n&#039;a aucun sens »
 </journal>
 
 
 <journal>
 La Tribune
 droite
-850. Wall Street repart de l’avant, sans un regard sur le Moyen Orient
-851. Apple attaque OpenAI pour détournement d’informations confidentielles
-852. Patriot, SAMP/T, résumé des annonces autour des missiles en marge du sommet de l’Otan
-853. La Chine récupère au filet un étage de lanceur
-854. Déficit de la Sécu : Macron missionne quatre experts pour repenser le financement de notre modèle social
-855. Pourquoi Xavier Niel continue d’étendre son empire télécom dans le monde
-856. BTP : Colas, Volvo et Total Energies testent l'électrification d'un chantier urbain à Lyon
-857. Algues vertes : la Région Bretagne déplore les insuffisances de l’État suite au rapport de la Cour des comptes
-858. Carole Delga : « Je préfère un TGV qu’une Micheline sur les rails »
-859. Énergies renouvelables : les Pays de la Loire veulent doubler la production d'ici à 2035
-860. Dans la réorganisation des routes maritimes, le Grand Port de Marseille conserve son influence
-861. ▶️ Les hélicoptères, l'atout très rentable d'Airbus : retrouvez l’émission Air&Défense
-862. La DGCCRF stoppe la hausse des billets après achat chez Volotea
-863. Boeing relance la machine avec une quatrième ligne d'assemblage du 737 MAX
-864. Couach fournira 24 vedettes à la Gendarmerie maritime pour plus de 100 millions d’euros
-865. Solaire : Sun Mobilités déploie le reconditionnement des batteries de camions électriques
-866. Défaillances d'entreprises : la crise s'enracine, loin du simple contrecoup post-Covid
-867. Souveraineté numérique : « Nous sommes passés d'une menace individuelle à un risque généralisé de kill switch»
-868. Hydroélectricté : face aux canicules à répétition, la Compagnie Nationale du Rhône planche sur l'adaptation
-869. Scaf, Airbus, Eurodrone, « super Rafale »… les quatre vérités d’Eric Trappier
+839. OPINION. « Accords franco-ukrainien et franco-allemand : vers un nouveau modèle de coopération industrielle de défense ? »
+840. Incendies : les entreprises évacuées autorisées à ouvrir le chômage partiel
+841. OPINION. « La démocratie peut-elle survivre aux dérèglements climatiques ? »
+842. Devoir de vigilance : TotalEnergies conteste l'obligation d'intégrer les émissions CO2 de ses clients
+843. « Cessons de demander aux neuro atypiques de "rentrer dans le moule" »
+844. En Gironde, des villes fantômes, des pins brûlés et des pompiers à perte de vue
+845. "Je suis complètement pessimiste sur la disponibilité des Canadair" : entretien exclusif avec le pilote avec Éric Durant.
+846. OPINION. « Présidentielle 2027 - climat : urgence ou oubli ? »
+847. Démarchage téléphonique : le 11 août, les entreprises qui appellent sans accord joueront gros
+848. Guerre en Iran, choc pétrolier et revers taïwanais : l'engrenage qui réécrit l'ordre mondial
+849. Économie spatiale mondiale : les grandes bascules de 2025
+850. OPINION. « Une gestion intelligente de l’eau et des agriculteurs bien rémunérés sont les premiers leviers contre le réchauffement climatique »
+851. Tadej Pogacar remporte le Tour de France pour la cinquième fois, le prodige français Paul Seixas termine au pied du podium
+852. OPINION. « Désormais, c’est à Bruxelles que s’écrit la réussite de la politique d’électrification française »
+853. OPINION. « Les banques européennes publient leurs comptes... Mais que veulent-elles financer demain ? »
+854. Incendies : ce qu’il faut retenir de ce dimanche en Europe
+855. « Qui sont tous ces tarés qui roulent aussi vite ? » : Trois semaines dans la roue de Paul Seixas sur le Tour de France
+856. Gay pride de Berlin : un attentat islamiste fait un mort et 29 blessés, la traque du suspect se poursuit
+857. Portrait : Jean-Brice Dumont, Responsable de la division Air Power d’Airbus Defence and Space
+858. Portrait : Jean-Brice Dumont, futur directeur général de MBDA
 </journal>
 
 
@@ -1007,16 +996,16 @@ gauche
 <journal>
 Fdesouche
 droite
-870. Nice : 10 ans après l’attentat du 14 juillet, un frère du terroriste Mohamed Lahouaiej Bouhlel, recherché… Ce Tunisien en situation irrégulière squatte un studio près de la Promenade et terrifie son immeuble (MàJ : interpellé, placé sous OQTF et en CRA)
-871. Essonne : sous contrôle judiciaire après avoir volé un poney pour « le ramener en Algérie », Yasser K. s’introduit dans un domicile, encore relâché il vise une concession auto… Pénalement irresponsable, ce migrant algérien sera hospitalisé sous contrainte
-872. Le Financial Times annonce la fin du mythe de l’immigration de masse comme remède économique au vieillissement, aux pénuries de main-d’œuvre et au ralentissement de la croissance
-873. Irlande : une mère de famille américaine d’extrême-gauche pro-diversité, ayant refait sa vie avec un jeune homme venu du Moyen-Orient, massacrée chez elle… Ahmad, principal suspect, est introuvable et aurait quitté le pays
-874. La chute de la natalité ne condamnerait pas l’économie : la pénurie de jeunes travailleurs accélérerait l’innovation
-875. Dijon (21) : sur le point d’être condamné à 10 ans de prison pour avoir violé l’épouse de son ami un soir du Ramadan… le Marocain Ahmed Garbouz profite d’une pause pour s’enfuir du tribunal
-876. Le Conseil municipal d’Ivry-sur-Seine décide de dépenser 46 000€ pour le développement du Mali malgré le sentiment anti-français qui y règne et une dette communale dépassant 100 millions €
-877. Nancy (54) : un homme portant un crop top expulsé et menacé par le gérant d’un Carrefour Express. « Il m’a dit “on a des femmes, des sœurs qui n’ont pas à voir ce genre de choses” et que c’étaient ses [propres] lois »
-878. Bordeaux (33) : après le match France-Maroc, deux Ivoiriens de 16 et 19 ans blessés au couteau place de la Victoire, un suspect interpellé
-879. Mâcon (71) :  quatre femmes agressées sexuellement sous la menace d’une arme blanche en quelques jours, un adolescent de 14 ans interpellé
+859. Incendies titanesques : la préfète de Gironde Sophie Brocas demande aux agriculteurs… de remplir “un fichier sur un site” avant de venir aider les pompiers. “La générosité c’est très bien, à condition que ce soit organisé”
+860. Petit-Caux (76) : Ali, chauffeur VTC venu d’Algérie et père de 6 enfants, condamné pour s’être fait de l’argent en transportant des migrants clandestins cherchant à traverser la Manche. 2 ans ferme requis, il écope de sursis
+861. Attentat islamiste à la Gay Pride de Berlin : une femme tuée à la machette, 29 blessés. Abdul Ballout, 21 ans, Allemand d’origine libanaise, déjà connu des services pour des faits liés au terrorisme (MàJ : Il a été abattu)
+862. Pau (64) : une femme de 92 ans violemment agressée pour ses bijoux, elle a 45 jours d’ITT. Les suspects sont deux hommes qui bénéficiaient d’une liberté en sursis probatoire
+863. Villiers-en-Bière (77) : une femme de 69 ans traînée en voiture sur un parking par le voleur de son sac à main. Un Roumain, avec treize mentions au casier judiciaire, condamné à 24 mois de prison et 1 500 € d’amende
+864. Mantes-la-Jolie (78) : un individu condamné à huit ans de prison pour une agression sexuelle dans le parking de la gare routière. Il avait déjà été condamné pour viol sur mineur et agressions sexuelles
+865. Le criminologue Xavier Raufer explique comment le gouvernement camoufle une explosion des cambriolages en France
+866. Ivry (94). Un bus RATP a un accident, son conducteur roulait sans permis et sous stupéfiants
+867. Paris : un homme tué d’un coup de couteau après une rixe dans le 10e arrondissement, trois blessés
+868. Meaux (77) : Des enfants de 9 et 12 ans provoquent un feu de végétation en tirant des mortiers d’artifice. Ils ont été remis à leurs parents, qui seront convoqués ultérieurement.
 </journal>
 
 </titres>
