@@ -51,3 +51,19 @@ def post(text, image_paths=()):
     print(f"Post publié: https://x.com/i/status/{post_id}")
 
     return post_id
+
+
+# ------------------------------------------------------------------
+# POINT D'ENTRÉE DU SCRIPT
+# Ce bloc ne s'exécute que si on lance le fichier directement
+# (python post_x.py ...), pas si on l'importe depuis un autre script.
+# ------------------------------------------------------------------
+if __name__ == "__main__":
+    # Usage : python post_x.py sujet_1.txt image1.png [image2.png ...]
+    #   sys.argv[0] = "post_x.py" (le nom du script)
+    #   sys.argv[1] = le fichier texte contenant le post
+    #   sys.argv[2:] = toutes les images éventuelles qui suivent
+    text = open(sys.argv[1], encoding="utf-8").read().strip()
+
+    # Publier le post
+    post(text, sys.argv[2:])
