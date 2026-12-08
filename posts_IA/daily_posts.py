@@ -2,7 +2,7 @@ import os, sys, requests
 from requests_oauthlib import OAuth1
 
 auth = OAuth1(
-    os.environ[]
+    os.environ["X_API_KEY"]
 )
 
 # ------------------------------------------------------------------
