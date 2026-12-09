@@ -1,9 +1,28 @@
-import os, sys, requests
-from requests_oauthlib import OAuth1
+import os, sys, requests, json
+from dotenv import load_dotenv
 
-auth = OAuth1(
-    os.environ["X_API_KEY"]
-)
+load_dotenv()
+TOKEN_FILE = "tokens.json"
+
+def get_access_token():
+    # Refresh token de départ
+    refresh = os.environ["X_REFRESH_TOKEN"]
+    # S'il existe une version plus récente, sauvegardée lors d'un lancement précédent, on la prend
+    if os.path.exists(TOKEN_FILE):
+        refresh = json.load(open(TOKEN_FILE))["refresh_token"]
+    # Demande à X un nouvel access token, l'app s'identifiant avec son Client ID et son Client Secret
+    r = requests.post(
+        "https://api.x.com/2/oauth2/token",
+        auth=(os.environ["X_CLIENT_ID"], os.environ["X_CLIENT_SECRET"]),
+        data={"grant_type": "refresh_token", "refresh_token": refresh},
+    )
+    r.raise_for_status()
+    # Récupère les jetons renvoyés : access token et nouveau refresh token
+    tokens = r.json()
+    # Sauvegarde le nouveau refresh token pour le prochain lancement
+    json.dump({"refresh_token": tokens["refresh_token"]}, open(TOKEN_FILE, "w"))
+    # Renvoie l'access token, qui servira à uploader les images et à publier
+    return tokens["access_token"]
 
 # ------------------------------------------------------------------
 # UPLOAD D'UNE IMAGE
