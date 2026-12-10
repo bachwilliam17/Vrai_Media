@@ -30,14 +30,14 @@ def get_access_token():
 # d'abord sur les serveurs de X, qui renvoient un identifiant de média.
 # C'est cet identifiant qu'on rattache ensuite au post.
 # ------------------------------------------------------------------
-def upload_image(path):
+def upload_image(path, headers):
 
     with open(path, "rb") as f:
 
         # Envoyer l'image à X
         r = requests.post(
             "https://api.x.com/2/media/upload",
-            auth=auth,
+            headers=headers,
             files={"media": f},
             data={"media_category": "tweet_image"},
         )
@@ -53,16 +53,21 @@ def upload_image(path):
 # Prend le texte du post et, en option, une liste de chemins d'images.
 # ------------------------------------------------------------------
 def post(text, image_paths=()):
+    headers = {"Authorization": f"Bearer {get_access_token()}"}
     # Contenu du post à commencer par le texte
     payload = {"text": text}
 
     # Ajoute la ou les image(s) au post
     if image_paths:
-        ids = [upload_image(p) for p in image_paths]
+        ids = [upload_image(p, headers) for p in image_paths]
         payload["media"] = {"media_ids": ids}
 
     # Envoyer la requête de création de post à l'API X
-    r = requests.post("https://api.x.com/2/tweets", json=payload)
+    r = requests.post(
+        "https://api.x.com/2/tweets", 
+        headers=headers, 
+        json=payload
+    )
     r.raise_for_status()
 
     # Retrouver l'URL du post
