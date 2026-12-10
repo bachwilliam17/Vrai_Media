@@ -77,6 +77,9 @@ def post(text, image_paths=()):
     return post_id
 
 
+def daily_posts():
+    
+
 # ------------------------------------------------------------------
 # POINT D'ENTRÉE DU SCRIPT
 # Ce bloc ne s'exécute que si on lance le fichier directement
