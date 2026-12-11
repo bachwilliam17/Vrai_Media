@@ -1,5 +1,6 @@
-import os, sys, requests, json
+import os, sys, requests, json, shutil
 from dotenv import load_dotenv
+from datetime import date
 
 load_dotenv()
 TOKEN_FILE = "tokens.json"
@@ -77,7 +78,42 @@ def post(text, image_paths=()):
     return post_id
 
 
+
+# ------------------------------------------------------------------
+# PUBLICATION QUOTIDIENNE
+# Publie un à un tous les posts quotidiens, puis range
+# chaque post publié dans Archives/<date du jour>/.
+# ------------------------------------------------------------------
 def daily_posts():
+    extensions = (".png", ".jpg", ".jpeg", ".webp", ".gif")
+
+    # Liste des images à poster dans le dossier
+    post_images = sorted(
+        f for f in os.listdir(".")
+        if os.path.isfile(f) and f.lower().endswith(extensions)
+    )
+
+    if not post_images:
+        print("Aucune image à publier.")
+        return
+
+    # Créer le dossier utilisé pour archiver les posts si pas déjà fait
+    archives_dir = os.path.join("Archives", date.today().isoformat())
+    os.makedirs(archives_dir, exist_ok=True)
+
+    # Publier les posts
+    for post_image in post_images:
+        try:
+            # Publication d'un post
+            post("", [post_image])
+        except requests.HTTPError as e:
+            print(f"Échec pour {post_image}: {e.response.text}")
+            continue
+
+        # Archiver le post automatiquement
+        shutil.move(post_image, os.path.join(archives_dir, post_image))
+        print(f"Post {post_image} archivé dans le dossier {archives_dir}")
+
     
 
 # ------------------------------------------------------------------
@@ -86,11 +122,4 @@ def daily_posts():
 # (python post_x.py ...), pas si on l'importe depuis un autre script.
 # ------------------------------------------------------------------
 if __name__ == "__main__":
-    # Usage : python post_x.py sujet_1.txt image1.png [image2.png ...]
-    #   sys.argv[0] = "post_x.py" (le nom du script)
-    #   sys.argv[1] = le fichier texte contenant le post
-    #   sys.argv[2:] = toutes les images éventuelles qui suivent
-    text = open(sys.argv[1], encoding="utf-8").read().strip()
-
-    # Publier le post
-    post(text, sys.argv[2:])
+    daily_posts()
