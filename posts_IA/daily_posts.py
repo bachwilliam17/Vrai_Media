@@ -1,10 +1,11 @@
-import os, sys, requests, json, shutil
+import os, requests, json, shutil
 from dotenv import load_dotenv
 from datetime import date
 
 load_dotenv()
 TOKEN_FILE = "tokens.json"
 
+# Authentification compte X
 def get_access_token():
     # Refresh token de départ
     refresh = os.environ["X_REFRESH_TOKEN"]
@@ -25,6 +26,8 @@ def get_access_token():
     # Renvoie l'access token, qui servira à uploader les images et à publier
     return tokens["access_token"]
 
+
+
 # ------------------------------------------------------------------
 # UPLOAD D'UNE IMAGE
 # Sur X, on ne joint pas directement une image à un post : on l'envoie
@@ -34,7 +37,6 @@ def get_access_token():
 def upload_image(path, headers):
 
     with open(path, "rb") as f:
-
         # Envoyer l'image à X
         r = requests.post(
             "https://api.x.com/2/media/upload",
@@ -56,7 +58,7 @@ def upload_image(path, headers):
 def post(text, image_paths=()):
     headers = {"Authorization": f"Bearer {get_access_token()}"}
     # Contenu du post à commencer par le texte
-    payload = {"text": text}
+    payload = {"text": text} if text else {}
 
     # Ajoute la ou les image(s) au post
     if image_paths:
