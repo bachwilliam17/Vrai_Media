@@ -107,7 +107,7 @@ def daily_posts():
     for post_image in post_images:
         try:
             # Publication d'un post
-            post("Test", [post_image])
+            post("", [post_image])
         except requests.HTTPError as e:
             print(f"Échec pour {post_image}: {e.response.text}")
             continue
